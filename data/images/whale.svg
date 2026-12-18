@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Blue whale illustration">
+  <rect width="800" height="600" fill="#0b2540"/>
+  <path d="M90 330c170-120 430-100 620 15-150 125-430 125-620-15z" fill="#7291a8"/>
+  <path d="M690 345c55-45 80-30 85 20-25 30-58 38-85 20z" fill="#7291a8"/>
+  <circle cx="185" cy="326" r="7" fill="#102030"/>
+  <path d="M300 410c70 35 190 35 250 0-35 75-210 75-250 0z" fill="#55778f"/>
+  <path d="M430 435l-40 85 95-72z" fill="#55778f"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Green turtle illustration">
+  <rect width="800" height="600" fill="#0d3548"/>
+  <ellipse cx="390" cy="330" rx="220" ry="150" fill="#7a9d62"/>
+  <path d="M250 330l140-105 140 105-140 120z" fill="#91b36f"/>
+  <circle cx="610" cy="330" r="65" fill="#789c5f"/>
+  <path d="M230 280l-115-95m115 220l-125 80m420-205l115-95m-115 220l125 80" fill="none" stroke="#668d53" stroke-width="50" stroke-linecap="round"/>
+</svg>

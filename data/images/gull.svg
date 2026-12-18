@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Lesser black-backed gull illustration">
+  <rect width="800" height="600" fill="#12304a"/>
+  <path d="M0 390c180-40 330 30 800-20v230H0z" fill="#1e5a78"/>
+  <path d="M180 330c120-80 270-75 390 15-95 15-170 75-270 85-65 6-120-20-120-100z" fill="#eef2f5"/>
+  <path d="M380 290c35-75 115-98 175-42-30 35-88 72-175 42z" fill="#cfd8de"/>
+  <circle cx="555" cy="248" r="38" fill="#f4f6f7"/>
+  <circle cx="566" cy="246" r="5" fill="#101820"/>
+  <path d="M590 250l58 18-56 14z" fill="#e6b84a"/>
+  <path d="M300 410c-55 34-85 72-95 112m170-112c55 34 85 72 95 112" fill="none" stroke="#e6b84a" stroke-width="10"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Loggerhead turtle illustration">
+  <rect width="800" height="600" fill="#12344d"/>
+  <ellipse cx="400" cy="320" rx="210" ry="145" fill="#9a7043"/>
+  <path d="M250 320l150-100 150 100-150 145z" fill="#b58b58"/>
+  <circle cx="610" cy="320" r="75" fill="#8e633d"/>
+  <path d="M230 270l-110-90m110 210l-120 85m410-205l110-85m-110 205l120 85" fill="none" stroke="#7f5a38" stroke-width="55" stroke-linecap="round"/>
+</svg>

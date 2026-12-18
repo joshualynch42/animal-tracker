@@ -1,0 +1,86 @@
+{
+  "thresholds": {
+    "recent_days": 3,
+    "stale_days": 30
+  },
+  "animals": [
+    {
+      "id": "arvin-lesser-black-backed-gull",
+      "display_name": "Arvin",
+      "species": "Lesser black-backed gull",
+      "source": "movebank",
+      "study_id": 1258895879,
+      "individual_id": 1774067789,
+      "force_historical": false,
+      "max_points": 5000,
+      "image_url": "images/gull.svg",
+      "image_credit": "Original lesser black-backed gull illustration for Animal Tracker; CC0"
+    },
+    {
+      "id": "sperm-whale-001",
+      "display_name": "Sperm Whale 00843",
+      "species": "Sperm whale",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/ff4e0556-ddd6-49c7-8bb1-d5af9107984a/content",
+      "individual_local_identifier": "2003GoM-Pma-00843",
+      "force_historical": true,
+      "image_url": "images/sperm-whale-001.jpg",
+      "image_credit": "6(18) Sperm whale.JPG; credit: Marion &amp; Christoph Aistleitner; licence: CC0; https://commons.wikimedia.org/wiki/File:6(18)_Sperm_whale.JPG"
+    },
+    {
+      "id": "blue-whale-001",
+      "display_name": "Blue Whale 00838",
+      "species": "Blue whale",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/715d54f1-08ee-45eb-98a7-92c24026ae59/content",
+      "individual_local_identifier": "2015CA-Bmu-00838",
+      "force_historical": true,
+      "image_url": "images/whale.svg",
+      "image_credit": "Original whale illustration for Animal Tracker; CC0"
+    },
+    {
+      "id": "fin-whale-001",
+      "display_name": "Fin Whale 05654",
+      "species": "Fin whale",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/715d54f1-08ee-45eb-98a7-92c24026ae59/content",
+      "individual_local_identifier": "2015CA-Bph-05654",
+      "force_historical": true,
+      "image_url": "images/fin-whale.svg",
+      "image_credit": "Original fin whale illustration for Animal Tracker; CC0"
+    },
+    {
+      "id": "humpback-whale-001",
+      "display_name": "Humpback Whale 88741",
+      "species": "Humpback whale",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/aca1254b-7574-4677-a4d0-5fc23415859f/content",
+      "individual_local_identifier": "88741",
+      "force_historical": true,
+      "image_url": "images/humpback-whale.svg",
+      "image_credit": "Original humpback whale illustration for Animal Tracker; CC0"
+    },
+    {
+      "id": "loggerhead-turtle-001",
+      "display_name": "Loggerhead Turtle 244",
+      "species": "Loggerhead turtle",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/cd8fe255-d496-4a55-b6c6-e6953562386d/content",
+      "individual_local_identifier": "244",
+      "force_historical": true,
+      "image_url": "images/loggerhead-turtle.svg",
+      "image_credit": "Original loggerhead turtle illustration for Animal Tracker; CC0"
+    },
+    {
+      "id": "green-turtle-001",
+      "display_name": "Green Turtle 52223",
+      "species": "Green turtle",
+      "source": "movebank_repository",
+      "csv_url": "https://datarepository.movebank.org/server/api/core/bitstreams/f6a7d086-a4e3-434f-bbce-6ba9022543e3/content",
+      "individual_local_identifier": "52223",
+      "force_historical": true,
+      "image_url": "images/green-turtle.svg",
+      "image_credit": "Original green turtle illustration for Animal Tracker; CC0"
+    }
+  ]
+}

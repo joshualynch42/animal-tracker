@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Fin whale illustration">
+  <rect width="800" height="600" fill="#102b49"/>
+  <path d="M70 350c180-155 470-95 650 25-170 105-470 115-650-25z" fill="#6f91a7"/>
+  <path d="M710 375c45-40 70-28 82 22-26 28-52 30-82 12z" fill="#6f91a7"/>
+  <circle cx="165" cy="344" r="7" fill="#102030"/>
+  <path d="M280 420c90 45 260 35 330-25-85 15-190 30-330 25z" fill="#c3d0d7"/>
+</svg>

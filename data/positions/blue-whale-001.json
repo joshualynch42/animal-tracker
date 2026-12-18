@@ -1,0 +1,3127 @@
+[
+  {
+    "timestamp": "2015-07-07T22:34:03Z",
+    "latitude": 34.05633,
+    "longitude": -119.14895999999999
+  },
+  {
+    "timestamp": "2015-07-07T23:18:32Z",
+    "latitude": 34.05756,
+    "longitude": -119.15030000000002
+  },
+  {
+    "timestamp": "2015-07-08T00:14:13Z",
+    "latitude": 34.0576,
+    "longitude": -119.14898
+  },
+  {
+    "timestamp": "2015-07-08T01:02:56Z",
+    "latitude": 34.05773,
+    "longitude": -119.13634000000002
+  },
+  {
+    "timestamp": "2015-07-08T01:50:39Z",
+    "latitude": 34.04905,
+    "longitude": -119.14744999999999
+  },
+  {
+    "timestamp": "2015-07-08T01:53:21Z",
+    "latitude": 34.06451,
+    "longitude": -119.14823999999999
+  },
+  {
+    "timestamp": "2015-07-08T03:33:07Z",
+    "latitude": 34.06366,
+    "longitude": -119.14648
+  },
+  {
+    "timestamp": "2015-07-08T04:22:03Z",
+    "latitude": 34.06592,
+    "longitude": -119.14844
+  },
+  {
+    "timestamp": "2015-07-08T04:58:47Z",
+    "latitude": 34.08412,
+    "longitude": -119.12162000000001
+  },
+  {
+    "timestamp": "2015-07-08T05:56:39Z",
+    "latitude": 34.09453,
+    "longitude": -119.11214999999999
+  },
+  {
+    "timestamp": "2015-07-08T06:42:11Z",
+    "latitude": 34.07904,
+    "longitude": -119.14839999999998
+  },
+  {
+    "timestamp": "2015-07-08T09:11:32Z",
+    "latitude": 34.08241,
+    "longitude": -119.18682999999999
+  },
+  {
+    "timestamp": "2015-07-08T10:46:58Z",
+    "latitude": 34.08965,
+    "longitude": -119.25713999999999
+  },
+  {
+    "timestamp": "2015-07-08T11:28:14Z",
+    "latitude": 34.09937,
+    "longitude": -119.25889000000001
+  },
+  {
+    "timestamp": "2015-07-08T11:43:34Z",
+    "latitude": 34.09999,
+    "longitude": -119.26524
+  },
+  {
+    "timestamp": "2015-07-08T12:32:58Z",
+    "latitude": 34.10327,
+    "longitude": -119.27620999999999
+  },
+  {
+    "timestamp": "2015-07-08T12:33:23Z",
+    "latitude": 34.06951,
+    "longitude": -119.25535000000002
+  },
+  {
+    "timestamp": "2015-07-08T13:07:12Z",
+    "latitude": 34.06845,
+    "longitude": -119.25798
+  },
+  {
+    "timestamp": "2015-07-08T13:22:45Z",
+    "latitude": 34.07907,
+    "longitude": -119.23046
+  },
+  {
+    "timestamp": "2015-07-08T14:06:47Z",
+    "latitude": 34.07349,
+    "longitude": -119.2405
+  },
+  {
+    "timestamp": "2015-07-08T15:01:35Z",
+    "latitude": 34.07709,
+    "longitude": -119.23795999999999
+  },
+  {
+    "timestamp": "2015-07-08T15:48:34Z",
+    "latitude": 34.07213,
+    "longitude": -119.24883
+  },
+  {
+    "timestamp": "2015-07-08T16:34:15Z",
+    "latitude": 34.08071,
+    "longitude": -119.25389000000001
+  },
+  {
+    "timestamp": "2015-07-08T17:23:58Z",
+    "latitude": 34.07531,
+    "longitude": -119.24547000000001
+  },
+  {
+    "timestamp": "2015-07-08T18:20:03Z",
+    "latitude": 34.07632,
+    "longitude": -119.25855000000001
+  },
+  {
+    "timestamp": "2015-07-08T19:01:34Z",
+    "latitude": 34.0777,
+    "longitude": -119.24547000000001
+  },
+  {
+    "timestamp": "2015-07-08T20:30:09Z",
+    "latitude": 34.06934,
+    "longitude": -119.27539000000002
+  },
+  {
+    "timestamp": "2015-07-08T22:17:18Z",
+    "latitude": 34.07549,
+    "longitude": -119.25486999999998
+  },
+  {
+    "timestamp": "2015-07-08T23:04:53Z",
+    "latitude": 34.05868,
+    "longitude": -119.20310999999998
+  },
+  {
+    "timestamp": "2015-07-08T23:49:00Z",
+    "latitude": 34.04206,
+    "longitude": -119.20974000000001
+  },
+  {
+    "timestamp": "2015-07-09T00:43:14Z",
+    "latitude": 34.06843,
+    "longitude": -119.21845000000002
+  },
+  {
+    "timestamp": "2015-07-09T01:30:48Z",
+    "latitude": 34.06324,
+    "longitude": -119.23282
+  },
+  {
+    "timestamp": "2015-07-09T02:24:52Z",
+    "latitude": 34.04592,
+    "longitude": -119.24558000000002
+  },
+  {
+    "timestamp": "2015-07-09T03:06:01Z",
+    "latitude": 34.03845,
+    "longitude": -119.25139000000001
+  },
+  {
+    "timestamp": "2015-07-09T03:08:28Z",
+    "latitude": 34.04073,
+    "longitude": -119.24786
+  },
+  {
+    "timestamp": "2015-07-09T04:38:48Z",
+    "latitude": 34.06207,
+    "longitude": -119.24036999999998
+  },
+  {
+    "timestamp": "2015-07-09T06:21:36Z",
+    "latitude": 34.05899,
+    "longitude": -119.23561000000001
+  },
+  {
+    "timestamp": "2015-07-09T08:58:01Z",
+    "latitude": 34.0751,
+    "longitude": -119.27751999999998
+  },
+  {
+    "timestamp": "2015-07-09T10:35:52Z",
+    "latitude": 34.10371,
+    "longitude": -119.27855
+  },
+  {
+    "timestamp": "2015-07-09T11:29:43Z",
+    "latitude": 34.10827,
+    "longitude": -119.29018000000002
+  },
+  {
+    "timestamp": "2015-07-09T12:03:36Z",
+    "latitude": 34.1057,
+    "longitude": -119.28712999999999
+  },
+  {
+    "timestamp": "2015-07-09T12:18:44Z",
+    "latitude": 34.10699,
+    "longitude": -119.28874000000002
+  },
+  {
+    "timestamp": "2015-07-09T12:34:23Z",
+    "latitude": 34.10017,
+    "longitude": -119.29050000000001
+  },
+  {
+    "timestamp": "2015-07-09T13:07:41Z",
+    "latitude": 34.10313,
+    "longitude": -119.29246999999998
+  },
+  {
+    "timestamp": "2015-07-09T13:49:07Z",
+    "latitude": 34.09089,
+    "longitude": -119.30716000000001
+  },
+  {
+    "timestamp": "2015-07-09T14:16:26Z",
+    "latitude": 34.0946,
+    "longitude": -119.31777
+  },
+  {
+    "timestamp": "2015-07-09T14:55:51Z",
+    "latitude": 34.10108,
+    "longitude": -119.31173000000001
+  },
+  {
+    "timestamp": "2015-07-09T15:22:55Z",
+    "latitude": 34.07704,
+    "longitude": -119.29978
+  },
+  {
+    "timestamp": "2015-07-09T16:58:03Z",
+    "latitude": 34.09794,
+    "longitude": -119.31988999999999
+  },
+  {
+    "timestamp": "2015-07-09T17:59:22Z",
+    "latitude": 34.10363,
+    "longitude": -119.32539
+  },
+  {
+    "timestamp": "2015-07-09T18:40:03Z",
+    "latitude": 34.10303,
+    "longitude": -119.30387999999999
+  },
+  {
+    "timestamp": "2015-07-09T20:19:55Z",
+    "latitude": 34.0537,
+    "longitude": -119.24851999999998
+  },
+  {
+    "timestamp": "2015-07-09T22:04:54Z",
+    "latitude": 34.07762,
+    "longitude": -119.2527
+  },
+  {
+    "timestamp": "2015-07-09T22:52:55Z",
+    "latitude": 34.06747,
+    "longitude": -119.22818999999998
+  },
+  {
+    "timestamp": "2015-07-09T23:21:35Z",
+    "latitude": 34.06745,
+    "longitude": -119.22888
+  },
+  {
+    "timestamp": "2015-07-10T00:34:54Z",
+    "latitude": 34.07669,
+    "longitude": -119.21211
+  },
+  {
+    "timestamp": "2015-07-10T00:54:19Z",
+    "latitude": 34.06464,
+    "longitude": -119.23009000000002
+  },
+  {
+    "timestamp": "2015-07-10T01:02:29Z",
+    "latitude": 34.0741,
+    "longitude": -119.19743
+  },
+  {
+    "timestamp": "2015-07-10T02:18:19Z",
+    "latitude": 34.06635,
+    "longitude": -119.23491999999999
+  },
+  {
+    "timestamp": "2015-07-10T02:29:07Z",
+    "latitude": 34.07284,
+    "longitude": -119.21438999999998
+  },
+  {
+    "timestamp": "2015-07-10T02:41:43Z",
+    "latitude": 34.06221,
+    "longitude": -119.24689999999998
+  },
+  {
+    "timestamp": "2015-07-10T04:09:30Z",
+    "latitude": 34.06655,
+    "longitude": -119.22906999999998
+  },
+  {
+    "timestamp": "2015-07-10T04:24:54Z",
+    "latitude": 34.07999,
+    "longitude": -119.21393999999998
+  },
+  {
+    "timestamp": "2015-07-10T05:14:38Z",
+    "latitude": 34.05361,
+    "longitude": -119.18675999999999
+  },
+  {
+    "timestamp": "2015-07-10T05:59:27Z",
+    "latitude": 34.04677,
+    "longitude": -119.17919999999998
+  },
+  {
+    "timestamp": "2015-07-10T08:51:30Z",
+    "latitude": 34.03559,
+    "longitude": -119.14212
+  },
+  {
+    "timestamp": "2015-07-10T10:29:52Z",
+    "latitude": 34.05251,
+    "longitude": -119.10570000000001
+  },
+  {
+    "timestamp": "2015-07-10T12:08:34Z",
+    "latitude": 34.08256,
+    "longitude": -119.18200000000002
+  },
+  {
+    "timestamp": "2015-07-10T12:54:35Z",
+    "latitude": 34.06882,
+    "longitude": -119.21873
+  },
+  {
+    "timestamp": "2015-07-10T13:20:47Z",
+    "latitude": 34.05621,
+    "longitude": -119.20958000000002
+  },
+  {
+    "timestamp": "2015-07-10T13:46:36Z",
+    "latitude": 34.059,
+    "longitude": -119.21280000000002
+  },
+  {
+    "timestamp": "2015-07-10T14:35:36Z",
+    "latitude": 34.04593,
+    "longitude": -119.23140999999998
+  },
+  {
+    "timestamp": "2015-07-10T14:56:50Z",
+    "latitude": 34.07785,
+    "longitude": -119.20306
+  },
+  {
+    "timestamp": "2015-07-10T15:21:03Z",
+    "latitude": 34.06218,
+    "longitude": -119.21857
+  },
+  {
+    "timestamp": "2015-07-10T16:38:43Z",
+    "latitude": 34.06974,
+    "longitude": -119.25711000000001
+  },
+  {
+    "timestamp": "2015-07-10T17:35:51Z",
+    "latitude": 34.06324,
+    "longitude": -119.24122
+  },
+  {
+    "timestamp": "2015-07-10T18:19:48Z",
+    "latitude": 34.06905,
+    "longitude": -119.20681000000002
+  },
+  {
+    "timestamp": "2015-07-10T20:14:16Z",
+    "latitude": 34.0576,
+    "longitude": -119.24417
+  },
+  {
+    "timestamp": "2015-07-10T21:56:06Z",
+    "latitude": 34.03528,
+    "longitude": -119.20469
+  },
+  {
+    "timestamp": "2015-07-10T22:46:59Z",
+    "latitude": 34.01986,
+    "longitude": -119.1916
+  },
+  {
+    "timestamp": "2015-07-10T23:32:30Z",
+    "latitude": 34.03859,
+    "longitude": -119.16041999999999
+  },
+  {
+    "timestamp": "2015-07-11T00:29:28Z",
+    "latitude": 34.0415,
+    "longitude": -119.15197999999998
+  },
+  {
+    "timestamp": "2015-07-11T00:42:39Z",
+    "latitude": 34.02301,
+    "longitude": -119.02813
+  },
+  {
+    "timestamp": "2015-07-11T01:56:06Z",
+    "latitude": 34.02165,
+    "longitude": -119.01432
+  },
+  {
+    "timestamp": "2015-07-11T02:05:05Z",
+    "latitude": 34.02563,
+    "longitude": -119.02037000000001
+  },
+  {
+    "timestamp": "2015-07-11T02:21:29Z",
+    "latitude": 34.02053,
+    "longitude": -119.00783000000001
+  },
+  {
+    "timestamp": "2015-07-11T03:37:16Z",
+    "latitude": 34.0067,
+    "longitude": -118.99605
+  },
+  {
+    "timestamp": "2015-07-11T03:58:34Z",
+    "latitude": 34.01472,
+    "longitude": -118.96653
+  },
+  {
+    "timestamp": "2015-07-11T04:55:21Z",
+    "latitude": 33.98837,
+    "longitude": -118.95837
+  },
+  {
+    "timestamp": "2015-07-11T05:41:51Z",
+    "latitude": 33.98106,
+    "longitude": -118.86545000000001
+  },
+  {
+    "timestamp": "2015-07-11T08:37:49Z",
+    "latitude": 33.93578,
+    "longitude": -118.70865
+  },
+  {
+    "timestamp": "2015-07-11T10:18:55Z",
+    "latitude": 33.93762,
+    "longitude": -118.59436
+  },
+  {
+    "timestamp": "2015-07-11T11:33:03Z",
+    "latitude": 33.90955,
+    "longitude": -118.49634
+  },
+  {
+    "timestamp": "2015-07-11T12:02:53Z",
+    "latitude": 33.87994,
+    "longitude": -118.51742000000002
+  },
+  {
+    "timestamp": "2015-07-11T12:43:31Z",
+    "latitude": 33.86364,
+    "longitude": -118.45929999999998
+  },
+  {
+    "timestamp": "2015-07-11T12:51:34Z",
+    "latitude": 33.86067,
+    "longitude": -118.45785999999998
+  },
+  {
+    "timestamp": "2015-07-11T13:11:17Z",
+    "latitude": 33.83715,
+    "longitude": -118.42149
+  },
+  {
+    "timestamp": "2015-07-11T14:25:06Z",
+    "latitude": 33.78114,
+    "longitude": -118.34887
+  },
+  {
+    "timestamp": "2015-07-11T14:32:35Z",
+    "latitude": 33.73164,
+    "longitude": -118.44013000000001
+  },
+  {
+    "timestamp": "2015-07-11T14:50:34Z",
+    "latitude": 33.71598,
+    "longitude": -118.44020999999998
+  },
+  {
+    "timestamp": "2015-07-11T16:22:04Z",
+    "latitude": 33.67912,
+    "longitude": -118.34818999999999
+  },
+  {
+    "timestamp": "2015-07-11T18:01:03Z",
+    "latitude": 33.64316,
+    "longitude": -118.25332
+  },
+  {
+    "timestamp": "2015-07-11T18:51:36Z",
+    "latitude": 33.64652,
+    "longitude": -118.26281
+  },
+  {
+    "timestamp": "2015-07-11T19:41:04Z",
+    "latitude": 33.65413,
+    "longitude": -118.27343000000002
+  },
+  {
+    "timestamp": "2015-07-11T20:02:52Z",
+    "latitude": 33.63089,
+    "longitude": -118.21345
+  },
+  {
+    "timestamp": "2015-07-11T21:44:06Z",
+    "latitude": 33.6369,
+    "longitude": -118.20931999999999
+  },
+  {
+    "timestamp": "2015-07-11T23:22:26Z",
+    "latitude": 33.60578,
+    "longitude": -118.24279000000001
+  },
+  {
+    "timestamp": "2015-07-12T00:09:00Z",
+    "latitude": 33.60185,
+    "longitude": -118.23131999999998
+  },
+  {
+    "timestamp": "2015-07-12T00:14:24Z",
+    "latitude": 33.64181,
+    "longitude": -118.27253000000002
+  },
+  {
+    "timestamp": "2015-07-12T01:26:33Z",
+    "latitude": 33.64704,
+    "longitude": -118.26755
+  },
+  {
+    "timestamp": "2015-07-12T01:51:04Z",
+    "latitude": 33.64287,
+    "longitude": -118.25734
+  },
+  {
+    "timestamp": "2015-07-12T03:08:14Z",
+    "latitude": 33.64793,
+    "longitude": -118.28039999999999
+  },
+  {
+    "timestamp": "2015-07-12T03:37:25Z",
+    "latitude": 33.64791,
+    "longitude": -118.28045
+  },
+  {
+    "timestamp": "2015-07-12T04:30:15Z",
+    "latitude": 33.6431,
+    "longitude": -118.28557999999998
+  },
+  {
+    "timestamp": "2015-07-12T05:16:00Z",
+    "latitude": 33.64469,
+    "longitude": -118.29277000000002
+  },
+  {
+    "timestamp": "2015-07-12T07:00:06Z",
+    "latitude": 33.65111,
+    "longitude": -118.30417
+  },
+  {
+    "timestamp": "2015-07-12T10:01:57Z",
+    "latitude": 33.65991,
+    "longitude": -118.32175999999998
+  },
+  {
+    "timestamp": "2015-07-12T12:36:58Z",
+    "latitude": 33.67475,
+    "longitude": -118.28655
+  },
+  {
+    "timestamp": "2015-07-12T12:37:21Z",
+    "latitude": 33.66237,
+    "longitude": -118.29507999999998
+  },
+  {
+    "timestamp": "2015-07-12T14:07:04Z",
+    "latitude": 33.66243,
+    "longitude": -118.3125
+  },
+  {
+    "timestamp": "2015-07-12T14:16:33Z",
+    "latitude": 33.6482,
+    "longitude": -118.29854
+  },
+  {
+    "timestamp": "2015-07-12T14:21:25Z",
+    "latitude": 33.66031,
+    "longitude": -118.30808000000002
+  },
+  {
+    "timestamp": "2015-07-12T15:57:36Z",
+    "latitude": 33.6593,
+    "longitude": -118.30880000000002
+  },
+  {
+    "timestamp": "2015-07-12T16:52:48Z",
+    "latitude": 33.65617,
+    "longitude": -118.30774
+  },
+  {
+    "timestamp": "2015-07-12T17:38:44Z",
+    "latitude": 33.64824,
+    "longitude": -118.31024
+  },
+  {
+    "timestamp": "2015-07-12T18:32:20Z",
+    "latitude": 33.64485,
+    "longitude": -118.27704
+  },
+  {
+    "timestamp": "2015-07-12T19:23:29Z",
+    "latitude": 33.63755,
+    "longitude": -118.28001999999998
+  },
+  {
+    "timestamp": "2015-07-12T19:49:34Z",
+    "latitude": 33.64776,
+    "longitude": -118.29766999999998
+  },
+  {
+    "timestamp": "2015-07-12T21:33:40Z",
+    "latitude": 33.71141,
+    "longitude": -118.33289000000002
+  },
+  {
+    "timestamp": "2015-07-12T23:14:43Z",
+    "latitude": 33.71967,
+    "longitude": -118.33944
+  },
+  {
+    "timestamp": "2015-07-12T23:45:41Z",
+    "latitude": 33.66371,
+    "longitude": -118.30549000000002
+  },
+  {
+    "timestamp": "2015-07-12T23:54:39Z",
+    "latitude": 33.66093,
+    "longitude": -118.3056
+  },
+  {
+    "timestamp": "2015-07-13T00:52:28Z",
+    "latitude": 33.63822,
+    "longitude": -118.29309
+  },
+  {
+    "timestamp": "2015-07-13T01:30:55Z",
+    "latitude": 33.65478,
+    "longitude": -118.2969
+  },
+  {
+    "timestamp": "2015-07-13T01:46:38Z",
+    "latitude": 33.65887,
+    "longitude": -118.27321999999998
+  },
+  {
+    "timestamp": "2015-07-13T02:34:31Z",
+    "latitude": 33.64058,
+    "longitude": -118.25787
+  },
+  {
+    "timestamp": "2015-07-13T03:20:55Z",
+    "latitude": 33.62657,
+    "longitude": -118.23446000000001
+  },
+  {
+    "timestamp": "2015-07-13T04:12:12Z",
+    "latitude": 33.61828,
+    "longitude": -118.22530999999998
+  },
+  {
+    "timestamp": "2015-07-13T04:17:39Z",
+    "latitude": 33.61396,
+    "longitude": -118.22127999999998
+  },
+  {
+    "timestamp": "2015-07-13T04:57:46Z",
+    "latitude": 33.58362,
+    "longitude": -118.22012999999998
+  },
+  {
+    "timestamp": "2015-07-13T06:36:55Z",
+    "latitude": 33.53876,
+    "longitude": -118.14323999999999
+  },
+  {
+    "timestamp": "2015-07-13T09:50:55Z",
+    "latitude": 33.48509,
+    "longitude": -117.92466999999999
+  },
+  {
+    "timestamp": "2015-07-13T11:38:53Z",
+    "latitude": 33.44717,
+    "longitude": -117.85512
+  },
+  {
+    "timestamp": "2015-07-13T12:04:57Z",
+    "latitude": 33.44737,
+    "longitude": -117.85523
+  },
+  {
+    "timestamp": "2015-07-13T12:10:43Z",
+    "latitude": 33.48476,
+    "longitude": -117.90392
+  },
+  {
+    "timestamp": "2015-07-13T12:22:17Z",
+    "latitude": 33.50359,
+    "longitude": -117.89798000000002
+  },
+  {
+    "timestamp": "2015-07-13T13:42:31Z",
+    "latitude": 33.50337,
+    "longitude": -117.89647
+  },
+  {
+    "timestamp": "2015-07-13T14:04:39Z",
+    "latitude": 33.4748,
+    "longitude": -117.86106999999998
+  },
+  {
+    "timestamp": "2015-07-13T15:23:05Z",
+    "latitude": 33.53166,
+    "longitude": -117.85995
+  },
+  {
+    "timestamp": "2015-07-13T15:30:15Z",
+    "latitude": 33.53015,
+    "longitude": -117.85338000000002
+  },
+  {
+    "timestamp": "2015-07-13T17:21:51Z",
+    "latitude": 33.51389,
+    "longitude": -117.78627
+  },
+  {
+    "timestamp": "2015-07-13T18:17:25Z",
+    "latitude": 33.52014,
+    "longitude": -117.81403
+  },
+  {
+    "timestamp": "2015-07-13T19:00:07Z",
+    "latitude": 33.5246,
+    "longitude": -117.85206
+  },
+  {
+    "timestamp": "2015-07-13T19:38:00Z",
+    "latitude": 33.53914,
+    "longitude": -117.88724000000002
+  },
+  {
+    "timestamp": "2015-07-13T21:16:59Z",
+    "latitude": 33.55153,
+    "longitude": -117.94004999999999
+  },
+  {
+    "timestamp": "2015-07-13T23:03:51Z",
+    "latitude": 33.54792,
+    "longitude": -117.95641999999998
+  },
+  {
+    "timestamp": "2015-07-13T23:25:51Z",
+    "latitude": 33.56241,
+    "longitude": -117.95919
+  },
+  {
+    "timestamp": "2015-07-13T23:43:16Z",
+    "latitude": 33.56057,
+    "longitude": -117.93878999999998
+  },
+  {
+    "timestamp": "2015-07-14T00:24:47Z",
+    "latitude": 33.56305,
+    "longitude": -117.94875000000002
+  },
+  {
+    "timestamp": "2015-07-14T01:02:29Z",
+    "latitude": 33.57248,
+    "longitude": -117.91579000000002
+  },
+  {
+    "timestamp": "2015-07-14T01:33:22Z",
+    "latitude": 33.59073,
+    "longitude": -117.93977999999998
+  },
+  {
+    "timestamp": "2015-07-14T02:05:25Z",
+    "latitude": 33.56161,
+    "longitude": -117.91635
+  },
+  {
+    "timestamp": "2015-07-14T02:42:03Z",
+    "latitude": 33.55705,
+    "longitude": -117.91439
+  },
+  {
+    "timestamp": "2015-07-14T03:02:36Z",
+    "latitude": 33.55452,
+    "longitude": -117.91300000000001
+  },
+  {
+    "timestamp": "2015-07-14T03:40:13Z",
+    "latitude": 33.53659,
+    "longitude": -117.85513
+  },
+  {
+    "timestamp": "2015-07-14T03:48:20Z",
+    "latitude": 33.53329,
+    "longitude": -117.85138999999998
+  },
+  {
+    "timestamp": "2015-07-14T04:34:05Z",
+    "latitude": 33.51011,
+    "longitude": -117.84894
+  },
+  {
+    "timestamp": "2015-07-14T05:35:07Z",
+    "latitude": 33.48531,
+    "longitude": -117.82713999999999
+  },
+  {
+    "timestamp": "2015-07-14T06:14:56Z",
+    "latitude": 33.45252,
+    "longitude": -117.80374999999998
+  },
+  {
+    "timestamp": "2015-07-14T09:39:49Z",
+    "latitude": 33.36415,
+    "longitude": -117.73541
+  },
+  {
+    "timestamp": "2015-07-14T11:21:14Z",
+    "latitude": 33.31529,
+    "longitude": -117.67973999999998
+  },
+  {
+    "timestamp": "2015-07-14T11:42:06Z",
+    "latitude": 33.30336,
+    "longitude": -117.67264
+  },
+  {
+    "timestamp": "2015-07-14T11:42:06Z",
+    "latitude": 33.30427,
+    "longitude": -117.66951
+  },
+  {
+    "timestamp": "2015-07-14T12:14:25Z",
+    "latitude": 33.29675,
+    "longitude": -117.65494999999999
+  },
+  {
+    "timestamp": "2015-07-14T13:20:17Z",
+    "latitude": 33.23801,
+    "longitude": -117.57366999999999
+  },
+  {
+    "timestamp": "2015-07-14T13:22:23Z",
+    "latitude": 33.25835,
+    "longitude": -117.58739
+  },
+  {
+    "timestamp": "2015-07-14T14:53:44Z",
+    "latitude": 33.20974,
+    "longitude": -117.52188000000001
+  },
+  {
+    "timestamp": "2015-07-14T15:03:17Z",
+    "latitude": 33.19854,
+    "longitude": -117.52663999999999
+  },
+  {
+    "timestamp": "2015-07-14T17:00:28Z",
+    "latitude": 33.13953,
+    "longitude": -117.44634000000002
+  },
+  {
+    "timestamp": "2015-07-14T17:59:23Z",
+    "latitude": 33.09689,
+    "longitude": -117.40568999999999
+  },
+  {
+    "timestamp": "2015-07-14T18:44:46Z",
+    "latitude": 33.11295,
+    "longitude": -117.4572
+  },
+  {
+    "timestamp": "2015-07-14T21:02:31Z",
+    "latitude": 33.07571,
+    "longitude": -117.39206000000001
+  },
+  {
+    "timestamp": "2015-07-14T22:55:15Z",
+    "latitude": 33.07169,
+    "longitude": -117.41320000000002
+  },
+  {
+    "timestamp": "2015-07-14T23:40:52Z",
+    "latitude": 33.05838,
+    "longitude": -117.40408
+  },
+  {
+    "timestamp": "2015-07-15T00:42:11Z",
+    "latitude": 33.0558,
+    "longitude": -117.35505
+  },
+  {
+    "timestamp": "2015-07-15T01:22:43Z",
+    "latitude": 33.0468,
+    "longitude": -117.37483
+  },
+  {
+    "timestamp": "2015-07-15T01:33:51Z",
+    "latitude": 33.0519,
+    "longitude": -117.36025999999998
+  },
+  {
+    "timestamp": "2015-07-15T02:18:57Z",
+    "latitude": 33.03344,
+    "longitude": -117.35082
+  },
+  {
+    "timestamp": "2015-07-15T03:11:07Z",
+    "latitude": 33.02038,
+    "longitude": -117.36187000000001
+  },
+  {
+    "timestamp": "2015-07-15T04:14:58Z",
+    "latitude": 33.0291,
+    "longitude": -117.37894
+  },
+  {
+    "timestamp": "2015-07-15T05:10:49Z",
+    "latitude": 33.03268,
+    "longitude": -117.35137
+  },
+  {
+    "timestamp": "2015-07-15T05:58:35Z",
+    "latitude": 33.03562,
+    "longitude": -117.36597999999998
+  },
+  {
+    "timestamp": "2015-07-15T09:28:38Z",
+    "latitude": 33.04191,
+    "longitude": -117.37846000000002
+  },
+  {
+    "timestamp": "2015-07-15T11:12:21Z",
+    "latitude": 33.04987,
+    "longitude": -117.37333000000001
+  },
+  {
+    "timestamp": "2015-07-15T12:01:06Z",
+    "latitude": 33.06317,
+    "longitude": -117.35185999999999
+  },
+  {
+    "timestamp": "2015-07-15T12:44:35Z",
+    "latitude": 33.06199,
+    "longitude": -117.38763
+  },
+  {
+    "timestamp": "2015-07-15T12:53:59Z",
+    "latitude": 33.06703,
+    "longitude": -117.39618999999999
+  },
+  {
+    "timestamp": "2015-07-15T13:38:33Z",
+    "latitude": 33.07956,
+    "longitude": -117.38217
+  },
+  {
+    "timestamp": "2015-07-15T14:37:17Z",
+    "latitude": 33.05899,
+    "longitude": -117.40421
+  },
+  {
+    "timestamp": "2015-07-15T15:26:19Z",
+    "latitude": 33.05692,
+    "longitude": -117.41189
+  },
+  {
+    "timestamp": "2015-07-15T16:39:47Z",
+    "latitude": 33.00501,
+    "longitude": -117.38319000000001
+  },
+  {
+    "timestamp": "2015-07-15T17:32:43Z",
+    "latitude": 33.01094,
+    "longitude": -117.36685
+  },
+  {
+    "timestamp": "2015-07-15T18:20:02Z",
+    "latitude": 32.97901,
+    "longitude": -117.35318000000001
+  },
+  {
+    "timestamp": "2015-07-15T20:50:57Z",
+    "latitude": 32.94609,
+    "longitude": -117.33327
+  },
+  {
+    "timestamp": "2015-07-15T22:42:14Z",
+    "latitude": 32.88022,
+    "longitude": -117.36806000000001
+  },
+  {
+    "timestamp": "2015-07-15T23:22:36Z",
+    "latitude": 32.88295,
+    "longitude": -117.35269
+  },
+  {
+    "timestamp": "2015-07-16T00:11:43Z",
+    "latitude": 32.86631,
+    "longitude": -117.34168
+  },
+  {
+    "timestamp": "2015-07-16T01:03:28Z",
+    "latitude": 32.8568,
+    "longitude": -117.34555
+  },
+  {
+    "timestamp": "2015-07-16T01:08:50Z",
+    "latitude": 32.87452,
+    "longitude": -117.33278000000001
+  },
+  {
+    "timestamp": "2015-07-16T01:57:10Z",
+    "latitude": 32.88855,
+    "longitude": -117.3563
+  },
+  {
+    "timestamp": "2015-07-16T02:43:07Z",
+    "latitude": 32.88075,
+    "longitude": -117.34368
+  },
+  {
+    "timestamp": "2015-07-16T03:54:25Z",
+    "latitude": 32.87824,
+    "longitude": -117.36074000000002
+  },
+  {
+    "timestamp": "2015-07-16T04:50:48Z",
+    "latitude": 32.88273,
+    "longitude": -117.37644
+  },
+  {
+    "timestamp": "2015-07-16T05:34:26Z",
+    "latitude": 32.87045,
+    "longitude": -117.36487
+  },
+  {
+    "timestamp": "2015-07-16T09:23:54Z",
+    "latitude": 32.805,
+    "longitude": -117.3615
+  },
+  {
+    "timestamp": "2015-07-16T10:57:31Z",
+    "latitude": 32.73103,
+    "longitude": -117.3253
+  },
+  {
+    "timestamp": "2015-07-16T12:17:42Z",
+    "latitude": 32.66607,
+    "longitude": -117.36956
+  },
+  {
+    "timestamp": "2015-07-16T12:30:02Z",
+    "latitude": 32.64968,
+    "longitude": -117.37162000000001
+  },
+  {
+    "timestamp": "2015-07-16T13:28:46Z",
+    "latitude": 32.61145,
+    "longitude": -117.33147
+  },
+  {
+    "timestamp": "2015-07-16T13:52:47Z",
+    "latitude": 32.59514,
+    "longitude": -117.35912000000002
+  },
+  {
+    "timestamp": "2015-07-16T14:13:50Z",
+    "latitude": 32.57708,
+    "longitude": -117.3656
+  },
+  {
+    "timestamp": "2015-07-16T15:11:59Z",
+    "latitude": 32.57972,
+    "longitude": -117.37375
+  },
+  {
+    "timestamp": "2015-07-16T15:49:52Z",
+    "latitude": 32.55889,
+    "longitude": -117.38425000000001
+  },
+  {
+    "timestamp": "2015-07-16T16:16:35Z",
+    "latitude": 32.52715,
+    "longitude": -117.39719
+  },
+  {
+    "timestamp": "2015-07-16T17:12:36Z",
+    "latitude": 32.50117,
+    "longitude": -117.41424
+  },
+  {
+    "timestamp": "2015-07-16T17:58:54Z",
+    "latitude": 32.47116,
+    "longitude": -117.28375
+  },
+  {
+    "timestamp": "2015-07-16T18:52:19Z",
+    "latitude": 32.41889,
+    "longitude": -117.27296999999999
+  },
+  {
+    "timestamp": "2015-07-16T19:36:16Z",
+    "latitude": 32.4421,
+    "longitude": -117.2699
+  },
+  {
+    "timestamp": "2015-07-16T20:47:12Z",
+    "latitude": 32.36952,
+    "longitude": -117.21048000000002
+  },
+  {
+    "timestamp": "2015-07-16T22:24:42Z",
+    "latitude": 32.35623,
+    "longitude": -117.21100999999999
+  },
+  {
+    "timestamp": "2015-07-16T23:51:59Z",
+    "latitude": 32.53748,
+    "longitude": -117.31418
+  },
+  {
+    "timestamp": "2015-07-17T00:29:19Z",
+    "latitude": 32.55825,
+    "longitude": -117.30748
+  },
+  {
+    "timestamp": "2015-07-17T00:53:32Z",
+    "latitude": 32.60023,
+    "longitude": -117.34199999999998
+  },
+  {
+    "timestamp": "2015-07-17T01:29:19Z",
+    "latitude": 32.62181,
+    "longitude": -117.35244
+  },
+  {
+    "timestamp": "2015-07-17T02:12:31Z",
+    "latitude": 32.64599,
+    "longitude": -117.36228
+  },
+  {
+    "timestamp": "2015-07-17T02:35:48Z",
+    "latitude": 32.65544,
+    "longitude": -117.35503
+  },
+  {
+    "timestamp": "2015-07-17T03:33:21Z",
+    "latitude": 32.66515,
+    "longitude": -117.33728000000002
+  },
+  {
+    "timestamp": "2015-07-17T03:51:34Z",
+    "latitude": 32.65058,
+    "longitude": -117.32432
+  },
+  {
+    "timestamp": "2015-07-17T05:13:57Z",
+    "latitude": 32.74007,
+    "longitude": -117.35640000000001
+  },
+  {
+    "timestamp": "2015-07-17T06:58:48Z",
+    "latitude": 32.79659,
+    "longitude": -117.37203
+  },
+  {
+    "timestamp": "2015-07-17T09:13:06Z",
+    "latitude": 32.87322,
+    "longitude": -117.38558
+  },
+  {
+    "timestamp": "2015-07-17T10:54:00Z",
+    "latitude": 32.93812,
+    "longitude": -117.38344000000001
+  },
+  {
+    "timestamp": "2015-07-17T11:42:22Z",
+    "latitude": 32.963,
+    "longitude": -117.37538999999998
+  },
+  {
+    "timestamp": "2015-07-17T11:46:02Z",
+    "latitude": 32.99131,
+    "longitude": -117.34111000000001
+  },
+  {
+    "timestamp": "2015-07-17T12:08:40Z",
+    "latitude": 33.00337,
+    "longitude": -117.33911
+  },
+  {
+    "timestamp": "2015-07-17T13:20:36Z",
+    "latitude": 33.05857,
+    "longitude": -117.33801
+  },
+  {
+    "timestamp": "2015-07-17T13:21:11Z",
+    "latitude": 33.061,
+    "longitude": -117.35185000000001
+  },
+  {
+    "timestamp": "2015-07-17T13:45:21Z",
+    "latitude": 33.05792,
+    "longitude": -117.33397
+  },
+  {
+    "timestamp": "2015-07-17T15:28:54Z",
+    "latitude": 33.13816,
+    "longitude": -117.35030999999998
+  },
+  {
+    "timestamp": "2015-07-17T17:38:39Z",
+    "latitude": 33.20393,
+    "longitude": -117.34881999999999
+  },
+  {
+    "timestamp": "2015-07-17T19:17:46Z",
+    "latitude": 33.26783,
+    "longitude": -117.35935999999998
+  },
+  {
+    "timestamp": "2015-07-17T20:31:10Z",
+    "latitude": 33.3151,
+    "longitude": -117.63747000000001
+  },
+  {
+    "timestamp": "2015-07-17T22:16:41Z",
+    "latitude": 33.35392,
+    "longitude": -117.66919000000001
+  },
+  {
+    "timestamp": "2015-07-17T23:06:35Z",
+    "latitude": 33.38452,
+    "longitude": -117.71278999999998
+  },
+  {
+    "timestamp": "2015-07-17T23:25:48Z",
+    "latitude": 33.36957,
+    "longitude": -117.6719
+  },
+  {
+    "timestamp": "2015-07-18T00:42:56Z",
+    "latitude": 33.37234,
+    "longitude": -117.69398000000001
+  },
+  {
+    "timestamp": "2015-07-18T01:04:36Z",
+    "latitude": 33.37535,
+    "longitude": -117.75168
+  },
+  {
+    "timestamp": "2015-07-18T01:36:52Z",
+    "latitude": 33.37451,
+    "longitude": -117.72357
+  },
+  {
+    "timestamp": "2015-07-18T02:22:44Z",
+    "latitude": 33.41584,
+    "longitude": -117.74004
+  },
+  {
+    "timestamp": "2015-07-18T02:42:46Z",
+    "latitude": 33.38011,
+    "longitude": -117.73638
+  },
+  {
+    "timestamp": "2015-07-18T03:17:38Z",
+    "latitude": 33.39479,
+    "longitude": -117.74409
+  },
+  {
+    "timestamp": "2015-07-18T03:20:40Z",
+    "latitude": 33.39667,
+    "longitude": -117.74429
+  },
+  {
+    "timestamp": "2015-07-18T04:08:18Z",
+    "latitude": 33.40131,
+    "longitude": -117.78421
+  },
+  {
+    "timestamp": "2015-07-18T04:54:56Z",
+    "latitude": 33.38916,
+    "longitude": -117.79464000000002
+  },
+  {
+    "timestamp": "2015-07-18T05:44:34Z",
+    "latitude": 33.39742,
+    "longitude": -117.81411
+  },
+  {
+    "timestamp": "2015-07-18T06:34:48Z",
+    "latitude": 33.42227,
+    "longitude": -117.84195
+  },
+  {
+    "timestamp": "2015-07-18T09:02:24Z",
+    "latitude": 33.46397,
+    "longitude": -117.93321
+  },
+  {
+    "timestamp": "2015-07-18T10:40:48Z",
+    "latitude": 33.44609,
+    "longitude": -117.79955000000001
+  },
+  {
+    "timestamp": "2015-07-18T11:41:44Z",
+    "latitude": 33.45091,
+    "longitude": -117.80155000000002
+  },
+  {
+    "timestamp": "2015-07-18T12:24:03Z",
+    "latitude": 33.4514,
+    "longitude": -117.80911
+  },
+  {
+    "timestamp": "2015-07-18T12:49:35Z",
+    "latitude": 33.39291,
+    "longitude": -117.79065
+  },
+  {
+    "timestamp": "2015-07-18T13:07:57Z",
+    "latitude": 33.3948,
+    "longitude": -117.79124000000002
+  },
+  {
+    "timestamp": "2015-07-18T13:22:36Z",
+    "latitude": 33.39347,
+    "longitude": -117.80804
+  },
+  {
+    "timestamp": "2015-07-18T14:33:05Z",
+    "latitude": 33.39002,
+    "longitude": -117.80921999999998
+  },
+  {
+    "timestamp": "2015-07-18T14:46:07Z",
+    "latitude": 33.39171,
+    "longitude": -117.80565000000001
+  },
+  {
+    "timestamp": "2015-07-18T14:59:29Z",
+    "latitude": 33.39253,
+    "longitude": -117.80527999999998
+  },
+  {
+    "timestamp": "2015-07-18T17:19:49Z",
+    "latitude": 33.38967,
+    "longitude": -117.82031
+  },
+  {
+    "timestamp": "2015-07-18T18:55:08Z",
+    "latitude": 33.35837,
+    "longitude": -117.78703000000002
+  },
+  {
+    "timestamp": "2015-07-18T20:18:40Z",
+    "latitude": 33.33314,
+    "longitude": -117.80646000000002
+  },
+  {
+    "timestamp": "2015-07-18T22:08:25Z",
+    "latitude": 33.33236,
+    "longitude": -117.79750000000001
+  },
+  {
+    "timestamp": "2015-07-18T22:57:03Z",
+    "latitude": 33.35222,
+    "longitude": -117.81018
+  },
+  {
+    "timestamp": "2015-07-19T00:38:25Z",
+    "latitude": 33.33876,
+    "longitude": -117.8229
+  },
+  {
+    "timestamp": "2015-07-19T00:45:33Z",
+    "latitude": 33.3053,
+    "longitude": -117.79948999999999
+  },
+  {
+    "timestamp": "2015-07-19T01:08:00Z",
+    "latitude": 33.30728,
+    "longitude": -117.80122
+  },
+  {
+    "timestamp": "2015-07-19T02:11:14Z",
+    "latitude": 33.34022,
+    "longitude": -117.83022
+  },
+  {
+    "timestamp": "2015-07-19T02:19:15Z",
+    "latitude": 33.34583,
+    "longitude": -117.82607999999999
+  },
+  {
+    "timestamp": "2015-07-19T02:48:55Z",
+    "latitude": 33.33702,
+    "longitude": -117.83033
+  },
+  {
+    "timestamp": "2015-07-19T02:57:31Z",
+    "latitude": 33.33685,
+    "longitude": -117.83048
+  },
+  {
+    "timestamp": "2015-07-19T03:53:55Z",
+    "latitude": 33.33704,
+    "longitude": -117.83389
+  },
+  {
+    "timestamp": "2015-07-19T04:34:41Z",
+    "latitude": 33.3384,
+    "longitude": -117.83766
+  },
+  {
+    "timestamp": "2015-07-19T05:35:12Z",
+    "latitude": 33.33373,
+    "longitude": -117.88830000000002
+  },
+  {
+    "timestamp": "2015-07-19T06:11:03Z",
+    "latitude": 33.31984,
+    "longitude": -117.87810000000002
+  },
+  {
+    "timestamp": "2015-07-19T08:51:22Z",
+    "latitude": 33.31187,
+    "longitude": -117.89004
+  },
+  {
+    "timestamp": "2015-07-19T10:26:06Z",
+    "latitude": 33.33825,
+    "longitude": -117.839
+  },
+  {
+    "timestamp": "2015-07-19T12:06:04Z",
+    "latitude": 33.34169,
+    "longitude": -117.85223000000002
+  },
+  {
+    "timestamp": "2015-07-19T12:21:56Z",
+    "latitude": 33.33739,
+    "longitude": -117.90674999999999
+  },
+  {
+    "timestamp": "2015-07-19T12:59:12Z",
+    "latitude": 33.34245,
+    "longitude": -117.91424999999998
+  },
+  {
+    "timestamp": "2015-07-19T13:58:39Z",
+    "latitude": 33.36727,
+    "longitude": -117.94047999999998
+  },
+  {
+    "timestamp": "2015-07-19T14:40:47Z",
+    "latitude": 33.36328,
+    "longitude": -117.95989
+  },
+  {
+    "timestamp": "2015-07-19T14:41:09Z",
+    "latitude": 33.36823,
+    "longitude": -117.96562
+  },
+  {
+    "timestamp": "2015-07-19T16:57:51Z",
+    "latitude": 33.3864,
+    "longitude": -117.95073
+  },
+  {
+    "timestamp": "2015-07-19T17:58:15Z",
+    "latitude": 33.39239,
+    "longitude": -117.95947000000001
+  },
+  {
+    "timestamp": "2015-07-19T18:34:21Z",
+    "latitude": 33.37257,
+    "longitude": -117.96476000000001
+  },
+  {
+    "timestamp": "2015-07-19T20:07:49Z",
+    "latitude": 33.35189,
+    "longitude": -117.88657999999998
+  },
+  {
+    "timestamp": "2015-07-19T21:51:46Z",
+    "latitude": 33.30483,
+    "longitude": -117.8725
+  },
+  {
+    "timestamp": "2015-07-19T23:34:45Z",
+    "latitude": 33.29547,
+    "longitude": -117.93655000000001
+  },
+  {
+    "timestamp": "2015-07-20T00:11:53Z",
+    "latitude": 33.29456,
+    "longitude": -117.93862000000001
+  },
+  {
+    "timestamp": "2015-07-20T00:21:44Z",
+    "latitude": 33.31338,
+    "longitude": -117.93243999999999
+  },
+  {
+    "timestamp": "2015-07-20T00:38:20Z",
+    "latitude": 33.31026,
+    "longitude": -117.93392
+  },
+  {
+    "timestamp": "2015-07-20T01:55:52Z",
+    "latitude": 33.26838,
+    "longitude": -117.93
+  },
+  {
+    "timestamp": "2015-07-20T02:03:25Z",
+    "latitude": 33.29737,
+    "longitude": -117.94348
+  },
+  {
+    "timestamp": "2015-07-20T02:12:26Z",
+    "latitude": 33.28977,
+    "longitude": -117.94591
+  },
+  {
+    "timestamp": "2015-07-20T03:52:52Z",
+    "latitude": 33.26448,
+    "longitude": -117.86562
+  },
+  {
+    "timestamp": "2015-07-20T04:11:35Z",
+    "latitude": 33.25458,
+    "longitude": -117.89643000000001
+  },
+  {
+    "timestamp": "2015-07-20T05:13:43Z",
+    "latitude": 33.24362,
+    "longitude": -117.88511
+  },
+  {
+    "timestamp": "2015-07-20T05:55:25Z",
+    "latitude": 33.22716,
+    "longitude": -117.86160000000001
+  },
+  {
+    "timestamp": "2015-07-20T08:35:25Z",
+    "latitude": 33.24973,
+    "longitude": -117.89997
+  },
+  {
+    "timestamp": "2015-07-20T10:17:05Z",
+    "latitude": 33.24771,
+    "longitude": -117.94175999999999
+  },
+  {
+    "timestamp": "2015-07-20T11:50:17Z",
+    "latitude": 33.23856,
+    "longitude": -117.97757999999999
+  },
+  {
+    "timestamp": "2015-07-20T11:56:31Z",
+    "latitude": 33.2824,
+    "longitude": -117.95352
+  },
+  {
+    "timestamp": "2015-07-20T12:29:56Z",
+    "latitude": 33.3079,
+    "longitude": -117.94879
+  },
+  {
+    "timestamp": "2015-07-20T12:49:30Z",
+    "latitude": 33.2793,
+    "longitude": -117.95688000000001
+  },
+  {
+    "timestamp": "2015-07-20T13:33:20Z",
+    "latitude": 33.29073,
+    "longitude": -117.95872
+  },
+  {
+    "timestamp": "2015-07-20T14:27:56Z",
+    "latitude": 33.30205,
+    "longitude": -117.80878999999999
+  },
+  {
+    "timestamp": "2015-07-20T15:04:56Z",
+    "latitude": 33.29749,
+    "longitude": -117.78302
+  },
+  {
+    "timestamp": "2015-07-20T16:40:38Z",
+    "latitude": 33.29522,
+    "longitude": -117.71571
+  },
+  {
+    "timestamp": "2015-07-20T17:31:29Z",
+    "latitude": 33.26368,
+    "longitude": -117.75234
+  },
+  {
+    "timestamp": "2015-07-20T18:21:09Z",
+    "latitude": 33.19531,
+    "longitude": -117.6214
+  },
+  {
+    "timestamp": "2015-07-20T19:55:12Z",
+    "latitude": 33.14379,
+    "longitude": -117.50187
+  },
+  {
+    "timestamp": "2015-07-20T21:46:22Z",
+    "latitude": 33.23365,
+    "longitude": -117.32884000000001
+  },
+  {
+    "timestamp": "2015-07-20T22:31:33Z",
+    "latitude": 33.24065,
+    "longitude": -117.28096
+  },
+  {
+    "timestamp": "2015-07-20T23:18:54Z",
+    "latitude": 33.23752,
+    "longitude": -117.20917
+  },
+  {
+    "timestamp": "2015-07-20T23:45:58Z",
+    "latitude": 33.27687,
+    "longitude": -117.40242999999998
+  },
+  {
+    "timestamp": "2015-07-21T00:05:55Z",
+    "latitude": 33.19287,
+    "longitude": -117.48594
+  },
+  {
+    "timestamp": "2015-07-21T01:31:11Z",
+    "latitude": 33.18352,
+    "longitude": -117.50844000000001
+  },
+  {
+    "timestamp": "2015-07-21T01:41:01Z",
+    "latitude": 33.17611,
+    "longitude": -117.48349000000002
+  },
+  {
+    "timestamp": "2015-07-21T01:47:57Z",
+    "latitude": 33.16549,
+    "longitude": -117.47664
+  },
+  {
+    "timestamp": "2015-07-21T03:23:32Z",
+    "latitude": 33.1412,
+    "longitude": -117.46861999999999
+  },
+  {
+    "timestamp": "2015-07-21T03:49:06Z",
+    "latitude": 33.13406,
+    "longitude": -117.44287
+  },
+  {
+    "timestamp": "2015-07-21T04:53:06Z",
+    "latitude": 33.12103,
+    "longitude": -117.42622
+  },
+  {
+    "timestamp": "2015-07-21T05:32:27Z",
+    "latitude": 33.13391,
+    "longitude": -117.44463999999999
+  },
+  {
+    "timestamp": "2015-07-21T10:01:50Z",
+    "latitude": 33.12579,
+    "longitude": -117.47009
+  },
+  {
+    "timestamp": "2015-07-21T11:47:42Z",
+    "latitude": 33.12058,
+    "longitude": -117.45111
+  },
+  {
+    "timestamp": "2015-07-21T12:31:41Z",
+    "latitude": 33.12115,
+    "longitude": -117.45028000000002
+  },
+  {
+    "timestamp": "2015-07-21T12:53:10Z",
+    "latitude": 33.1062,
+    "longitude": -117.41395
+  },
+  {
+    "timestamp": "2015-07-21T13:49:46Z",
+    "latitude": 33.11903,
+    "longitude": -117.41653
+  },
+  {
+    "timestamp": "2015-07-21T14:17:51Z",
+    "latitude": 33.11309,
+    "longitude": -117.42484999999999
+  },
+  {
+    "timestamp": "2015-07-21T14:40:04Z",
+    "latitude": 33.13613,
+    "longitude": -117.46533
+  },
+  {
+    "timestamp": "2015-07-21T16:12:59Z",
+    "latitude": 33.14369,
+    "longitude": -117.46271999999999
+  },
+  {
+    "timestamp": "2015-07-21T17:56:26Z",
+    "latitude": 33.13093,
+    "longitude": -117.44884000000002
+  },
+  {
+    "timestamp": "2015-07-21T19:34:00Z",
+    "latitude": 33.12657,
+    "longitude": -117.42858999999999
+  },
+  {
+    "timestamp": "2015-07-21T19:52:08Z",
+    "latitude": 33.13385,
+    "longitude": -117.41856000000001
+  },
+  {
+    "timestamp": "2015-07-21T21:25:17Z",
+    "latitude": 33.06712,
+    "longitude": -117.40280000000001
+  },
+  {
+    "timestamp": "2015-07-21T23:10:31Z",
+    "latitude": 33.04456,
+    "longitude": -117.40203
+  },
+  {
+    "timestamp": "2015-07-21T23:24:33Z",
+    "latitude": 33.03437,
+    "longitude": -117.36054000000001
+  },
+  {
+    "timestamp": "2015-07-21T23:53:40Z",
+    "latitude": 33.02732,
+    "longitude": -117.34712999999999
+  },
+  {
+    "timestamp": "2015-07-22T01:08:16Z",
+    "latitude": 33.04097,
+    "longitude": -117.33176
+  },
+  {
+    "timestamp": "2015-07-22T01:16:29Z",
+    "latitude": 33.03172,
+    "longitude": -117.33021
+  },
+  {
+    "timestamp": "2015-07-22T01:40:07Z",
+    "latitude": 33.03644,
+    "longitude": -117.38395
+  },
+  {
+    "timestamp": "2015-07-22T02:44:09Z",
+    "latitude": 33.0432,
+    "longitude": -117.34896
+  },
+  {
+    "timestamp": "2015-07-22T02:52:06Z",
+    "latitude": 32.997,
+    "longitude": -117.31037
+  },
+  {
+    "timestamp": "2015-07-22T03:32:56Z",
+    "latitude": 32.99186,
+    "longitude": -117.33395000000002
+  },
+  {
+    "timestamp": "2015-07-22T04:23:58Z",
+    "latitude": 32.97301,
+    "longitude": -117.34102000000001
+  },
+  {
+    "timestamp": "2015-07-22T05:13:03Z",
+    "latitude": 32.95286,
+    "longitude": -117.37822
+  },
+  {
+    "timestamp": "2015-07-22T09:53:56Z",
+    "latitude": 32.89468,
+    "longitude": -117.3141
+  },
+  {
+    "timestamp": "2015-07-22T11:33:44Z",
+    "latitude": 32.86654,
+    "longitude": -117.32506999999998
+  },
+  {
+    "timestamp": "2015-07-22T11:41:23Z",
+    "latitude": 32.86686,
+    "longitude": -117.32485
+  },
+  {
+    "timestamp": "2015-07-22T12:18:50Z",
+    "latitude": 32.84311,
+    "longitude": -117.34663999999998
+  },
+  {
+    "timestamp": "2015-07-22T12:24:40Z",
+    "latitude": 32.83487,
+    "longitude": -117.33647000000002
+  },
+  {
+    "timestamp": "2015-07-22T13:20:22Z",
+    "latitude": 32.8049,
+    "longitude": -117.33839
+  },
+  {
+    "timestamp": "2015-07-22T13:59:56Z",
+    "latitude": 32.77831,
+    "longitude": -117.35047
+  },
+  {
+    "timestamp": "2015-07-22T14:02:41Z",
+    "latitude": 32.77186,
+    "longitude": -117.35636
+  },
+  {
+    "timestamp": "2015-07-22T14:57:07Z",
+    "latitude": 32.7431,
+    "longitude": -117.36773
+  },
+  {
+    "timestamp": "2015-07-22T16:46:28Z",
+    "latitude": 32.69117,
+    "longitude": -117.39240000000001
+  },
+  {
+    "timestamp": "2015-07-22T17:39:49Z",
+    "latitude": 32.64881,
+    "longitude": -117.41874999999999
+  },
+  {
+    "timestamp": "2015-07-22T18:30:45Z",
+    "latitude": 32.65287,
+    "longitude": -117.44001
+  },
+  {
+    "timestamp": "2015-07-22T19:17:22Z",
+    "latitude": 32.61758,
+    "longitude": -117.44803999999999
+  },
+  {
+    "timestamp": "2015-07-22T19:36:37Z",
+    "latitude": 32.60784,
+    "longitude": -117.47423
+  },
+  {
+    "timestamp": "2015-07-22T21:12:56Z",
+    "latitude": 32.51267,
+    "longitude": -117.44389999999999
+  },
+  {
+    "timestamp": "2015-07-22T22:55:12Z",
+    "latitude": 32.47883,
+    "longitude": -117.46445
+  },
+  {
+    "timestamp": "2015-07-22T23:44:58Z",
+    "latitude": 32.48928,
+    "longitude": -117.43569
+  },
+  {
+    "timestamp": "2015-07-23T00:39:03Z",
+    "latitude": 32.49645,
+    "longitude": -117.43574000000001
+  },
+  {
+    "timestamp": "2015-07-23T01:31:09Z",
+    "latitude": 32.54764,
+    "longitude": -117.39641
+  },
+  {
+    "timestamp": "2015-07-23T02:23:43Z",
+    "latitude": 32.56267,
+    "longitude": -117.38819999999998
+  },
+  {
+    "timestamp": "2015-07-23T02:24:07Z",
+    "latitude": 32.56846,
+    "longitude": -117.38879
+  },
+  {
+    "timestamp": "2015-07-23T03:12:31Z",
+    "latitude": 32.5743,
+    "longitude": -117.38689
+  },
+  {
+    "timestamp": "2015-07-23T04:02:34Z",
+    "latitude": 32.57324,
+    "longitude": -117.42129
+  },
+  {
+    "timestamp": "2015-07-23T04:02:58Z",
+    "latitude": 32.57067,
+    "longitude": -117.40825999999998
+  },
+  {
+    "timestamp": "2015-07-23T04:52:04Z",
+    "latitude": 32.55456,
+    "longitude": -117.40505999999999
+  },
+  {
+    "timestamp": "2015-07-23T05:42:36Z",
+    "latitude": 32.55098,
+    "longitude": -117.40938
+  },
+  {
+    "timestamp": "2015-07-23T06:32:50Z",
+    "latitude": 32.53844,
+    "longitude": -117.41741999999999
+  },
+  {
+    "timestamp": "2015-07-23T09:41:42Z",
+    "latitude": 32.41794,
+    "longitude": -117.48676
+  },
+  {
+    "timestamp": "2015-07-23T11:22:32Z",
+    "latitude": 32.36301,
+    "longitude": -117.45738
+  },
+  {
+    "timestamp": "2015-07-23T11:55:03Z",
+    "latitude": 32.34765,
+    "longitude": -117.45766
+  },
+  {
+    "timestamp": "2015-07-23T12:12:52Z",
+    "latitude": 32.30457,
+    "longitude": -117.44524999999999
+  },
+  {
+    "timestamp": "2015-07-23T12:56:40Z",
+    "latitude": 32.29114,
+    "longitude": -117.42957999999999
+  },
+  {
+    "timestamp": "2015-07-23T13:36:45Z",
+    "latitude": 32.26469,
+    "longitude": -117.43945
+  },
+  {
+    "timestamp": "2015-07-23T13:54:23Z",
+    "latitude": 32.28617,
+    "longitude": -117.34960999999998
+  },
+  {
+    "timestamp": "2015-07-23T14:40:26Z",
+    "latitude": 32.29235,
+    "longitude": -117.31636
+  },
+  {
+    "timestamp": "2015-07-23T17:12:06Z",
+    "latitude": 32.30352,
+    "longitude": -117.28483
+  },
+  {
+    "timestamp": "2015-07-23T18:12:23Z",
+    "latitude": 32.28115,
+    "longitude": -117.26848000000001
+  },
+  {
+    "timestamp": "2015-07-23T18:50:15Z",
+    "latitude": 32.2703,
+    "longitude": -117.26170000000002
+  },
+  {
+    "timestamp": "2015-07-23T19:28:35Z",
+    "latitude": 32.26966,
+    "longitude": -117.24772999999999
+  },
+  {
+    "timestamp": "2015-07-23T21:07:49Z",
+    "latitude": 32.30988,
+    "longitude": -117.23659
+  },
+  {
+    "timestamp": "2015-07-23T22:49:44Z",
+    "latitude": 32.38817,
+    "longitude": -117.29140000000001
+  },
+  {
+    "timestamp": "2015-07-23T23:37:54Z",
+    "latitude": 32.39936,
+    "longitude": -117.29613
+  },
+  {
+    "timestamp": "2015-07-24T00:12:12Z",
+    "latitude": 32.36816,
+    "longitude": -117.29056
+  },
+  {
+    "timestamp": "2015-07-24T01:18:59Z",
+    "latitude": 32.37903,
+    "longitude": -117.30457000000001
+  },
+  {
+    "timestamp": "2015-07-24T01:46:45Z",
+    "latitude": 32.35832,
+    "longitude": -117.30103
+  },
+  {
+    "timestamp": "2015-07-24T01:57:46Z",
+    "latitude": 32.3615,
+    "longitude": -117.30115999999998
+  },
+  {
+    "timestamp": "2015-07-24T02:53:33Z",
+    "latitude": 32.37173,
+    "longitude": -117.29788000000002
+  },
+  {
+    "timestamp": "2015-07-24T03:31:20Z",
+    "latitude": 32.34974,
+    "longitude": -117.28717
+  },
+  {
+    "timestamp": "2015-07-24T04:28:34Z",
+    "latitude": 32.36166,
+    "longitude": -117.27674000000002
+  },
+  {
+    "timestamp": "2015-07-24T06:10:08Z",
+    "latitude": 32.35204,
+    "longitude": -117.27693
+  },
+  {
+    "timestamp": "2015-07-24T09:32:47Z",
+    "latitude": 32.38768,
+    "longitude": -117.27402000000001
+  },
+  {
+    "timestamp": "2015-07-24T11:11:16Z",
+    "latitude": 32.39163,
+    "longitude": -117.26789
+  },
+  {
+    "timestamp": "2015-07-24T11:57:29Z",
+    "latitude": 32.38919,
+    "longitude": -117.26560999999998
+  },
+  {
+    "timestamp": "2015-07-24T12:36:29Z",
+    "latitude": 32.36974,
+    "longitude": -117.26387
+  },
+  {
+    "timestamp": "2015-07-24T13:00:13Z",
+    "latitude": 32.36176,
+    "longitude": -117.26198
+  },
+  {
+    "timestamp": "2015-07-24T13:41:05Z",
+    "latitude": 32.36305,
+    "longitude": -117.31423000000001
+  },
+  {
+    "timestamp": "2015-07-24T14:18:41Z",
+    "latitude": 32.35463,
+    "longitude": -117.32233
+  },
+  {
+    "timestamp": "2015-07-24T14:42:53Z",
+    "latitude": 32.36877,
+    "longitude": -117.28172
+  },
+  {
+    "timestamp": "2015-07-24T15:20:26Z",
+    "latitude": 32.397,
+    "longitude": -117.30610999999999
+  },
+  {
+    "timestamp": "2015-07-24T16:50:50Z",
+    "latitude": 32.41361,
+    "longitude": -117.29374000000001
+  },
+  {
+    "timestamp": "2015-07-24T18:29:03Z",
+    "latitude": 32.41809,
+    "longitude": -117.30741999999998
+  },
+  {
+    "timestamp": "2015-07-24T20:49:39Z",
+    "latitude": 32.37774,
+    "longitude": -117.29214999999999
+  },
+  {
+    "timestamp": "2015-07-24T22:42:58Z",
+    "latitude": 32.36905,
+    "longitude": -117.29230999999999
+  },
+  {
+    "timestamp": "2015-07-24T23:17:26Z",
+    "latitude": 32.37255,
+    "longitude": -117.28764000000001
+  },
+  {
+    "timestamp": "2015-07-24T23:49:35Z",
+    "latitude": 32.36941,
+    "longitude": -117.28716
+  },
+  {
+    "timestamp": "2015-07-25T01:04:37Z",
+    "latitude": 32.36656,
+    "longitude": -117.29139
+  },
+  {
+    "timestamp": "2015-07-25T01:14:44Z",
+    "latitude": 32.3591,
+    "longitude": -117.29811000000001
+  },
+  {
+    "timestamp": "2015-07-25T01:33:20Z",
+    "latitude": 32.32151,
+    "longitude": -117.26751000000002
+  },
+  {
+    "timestamp": "2015-07-25T02:56:26Z",
+    "latitude": 32.32129,
+    "longitude": -117.26114999999999
+  },
+  {
+    "timestamp": "2015-07-25T04:09:10Z",
+    "latitude": 32.31166,
+    "longitude": -117.25916999999998
+  },
+  {
+    "timestamp": "2015-07-25T05:04:20Z",
+    "latitude": 32.30852,
+    "longitude": -117.25706
+  },
+  {
+    "timestamp": "2015-07-25T05:50:04Z",
+    "latitude": 32.31697,
+    "longitude": -117.26393000000002
+  },
+  {
+    "timestamp": "2015-07-25T09:21:14Z",
+    "latitude": 32.34629,
+    "longitude": -117.31976
+  },
+  {
+    "timestamp": "2015-07-25T10:58:11Z",
+    "latitude": 32.34155,
+    "longitude": -117.29959
+  },
+  {
+    "timestamp": "2015-07-25T12:30:22Z",
+    "latitude": 32.34812,
+    "longitude": -117.30385000000001
+  },
+  {
+    "timestamp": "2015-07-25T13:31:03Z",
+    "latitude": 32.3464,
+    "longitude": -117.30505
+  },
+  {
+    "timestamp": "2015-07-25T13:43:03Z",
+    "latitude": 32.36074,
+    "longitude": -117.32828
+  },
+  {
+    "timestamp": "2015-07-25T14:12:02Z",
+    "latitude": 32.35768,
+    "longitude": -117.32501000000002
+  },
+  {
+    "timestamp": "2015-07-25T15:09:06Z",
+    "latitude": 32.35098,
+    "longitude": -117.32317999999998
+  },
+  {
+    "timestamp": "2015-07-25T16:31:11Z",
+    "latitude": 32.33321,
+    "longitude": -117.30988000000002
+  },
+  {
+    "timestamp": "2015-07-25T17:23:32Z",
+    "latitude": 32.31746,
+    "longitude": -117.30058
+  },
+  {
+    "timestamp": "2015-07-25T18:09:34Z",
+    "latitude": 32.33927,
+    "longitude": -117.27559
+  },
+  {
+    "timestamp": "2015-07-25T20:39:57Z",
+    "latitude": 32.32929,
+    "longitude": -117.31193000000002
+  },
+  {
+    "timestamp": "2015-07-25T22:23:02Z",
+    "latitude": 32.39575,
+    "longitude": -117.29979
+  },
+  {
+    "timestamp": "2015-07-25T23:08:32Z",
+    "latitude": 32.39427,
+    "longitude": -117.28087
+  },
+  {
+    "timestamp": "2015-07-26T00:53:13Z",
+    "latitude": 32.38568,
+    "longitude": -117.29329000000001
+  },
+  {
+    "timestamp": "2015-07-26T01:03:17Z",
+    "latitude": 32.38485,
+    "longitude": -117.29361
+  },
+  {
+    "timestamp": "2015-07-26T02:26:08Z",
+    "latitude": 32.36469,
+    "longitude": -117.27323000000001
+  },
+  {
+    "timestamp": "2015-07-26T02:47:28Z",
+    "latitude": 32.36455,
+    "longitude": -117.27629000000002
+  },
+  {
+    "timestamp": "2015-07-26T03:44:38Z",
+    "latitude": 32.34105,
+    "longitude": -117.28390999999999
+  },
+  {
+    "timestamp": "2015-07-26T05:29:14Z",
+    "latitude": 32.29536,
+    "longitude": -117.28019999999998
+  },
+  {
+    "timestamp": "2015-07-26T09:06:47Z",
+    "latitude": 32.26592,
+    "longitude": -117.21623
+  },
+  {
+    "timestamp": "2015-07-26T10:46:44Z",
+    "latitude": 32.28325,
+    "longitude": -117.26427000000001
+  },
+  {
+    "timestamp": "2015-07-26T12:01:03Z",
+    "latitude": 32.28363,
+    "longitude": -117.25259
+  },
+  {
+    "timestamp": "2015-07-26T13:20:05Z",
+    "latitude": 32.32926,
+    "longitude": -117.24885
+  },
+  {
+    "timestamp": "2015-07-26T13:20:32Z",
+    "latitude": 32.33974,
+    "longitude": -117.29199
+  },
+  {
+    "timestamp": "2015-07-26T13:40:45Z",
+    "latitude": 32.33823,
+    "longitude": -117.29016999999999
+  },
+  {
+    "timestamp": "2015-07-26T14:58:57Z",
+    "latitude": 32.35271,
+    "longitude": -117.28201000000001
+  },
+  {
+    "timestamp": "2015-07-26T14:59:27Z",
+    "latitude": 32.40846,
+    "longitude": -117.30831
+  },
+  {
+    "timestamp": "2015-07-26T16:11:17Z",
+    "latitude": 32.41816,
+    "longitude": -117.33341000000001
+  },
+  {
+    "timestamp": "2015-07-26T17:06:08Z",
+    "latitude": 32.42723,
+    "longitude": -117.34233
+  },
+  {
+    "timestamp": "2015-07-26T17:57:35Z",
+    "latitude": 32.45221,
+    "longitude": -117.29702
+  },
+  {
+    "timestamp": "2015-07-26T19:34:04Z",
+    "latitude": 32.43985,
+    "longitude": -117.34403
+  },
+  {
+    "timestamp": "2015-07-26T20:36:18Z",
+    "latitude": 32.48612,
+    "longitude": -117.36828
+  },
+  {
+    "timestamp": "2015-07-26T22:09:48Z",
+    "latitude": 32.46046,
+    "longitude": -117.30657
+  },
+  {
+    "timestamp": "2015-07-26T22:57:15Z",
+    "latitude": 32.46641,
+    "longitude": -117.30374
+  },
+  {
+    "timestamp": "2015-07-27T00:43:47Z",
+    "latitude": 32.46127,
+    "longitude": -117.28921
+  },
+  {
+    "timestamp": "2015-07-27T00:44:11Z",
+    "latitude": 32.45343,
+    "longitude": -117.36363
+  },
+  {
+    "timestamp": "2015-07-27T01:58:02Z",
+    "latitude": 32.41723,
+    "longitude": -117.37403
+  },
+  {
+    "timestamp": "2015-07-27T02:16:29Z",
+    "latitude": 32.4575,
+    "longitude": -117.35140000000001
+  },
+  {
+    "timestamp": "2015-07-27T02:25:27Z",
+    "latitude": 32.41752,
+    "longitude": -117.36869000000002
+  },
+  {
+    "timestamp": "2015-07-27T03:29:04Z",
+    "latitude": 32.40019,
+    "longitude": -117.28989000000001
+  },
+  {
+    "timestamp": "2015-07-27T03:34:07Z",
+    "latitude": 32.41506,
+    "longitude": -117.29961
+  },
+  {
+    "timestamp": "2015-07-27T04:23:09Z",
+    "latitude": 32.39515,
+    "longitude": -117.27248
+  },
+  {
+    "timestamp": "2015-07-27T05:11:31Z",
+    "latitude": 32.36847,
+    "longitude": -117.29079000000002
+  },
+  {
+    "timestamp": "2015-07-27T05:59:18Z",
+    "latitude": 32.35492,
+    "longitude": -117.28291999999999
+  },
+  {
+    "timestamp": "2015-07-27T06:50:53Z",
+    "latitude": 32.36141,
+    "longitude": -117.28951
+  },
+  {
+    "timestamp": "2015-07-27T08:57:40Z",
+    "latitude": 32.33585,
+    "longitude": -117.30783
+  },
+  {
+    "timestamp": "2015-07-27T10:36:23Z",
+    "latitude": 32.30413,
+    "longitude": -117.26974000000001
+  },
+  {
+    "timestamp": "2015-07-27T11:32:53Z",
+    "latitude": 32.2899,
+    "longitude": -117.2619
+  },
+  {
+    "timestamp": "2015-07-27T12:18:55Z",
+    "latitude": 32.27957,
+    "longitude": -117.26008000000002
+  },
+  {
+    "timestamp": "2015-07-27T12:55:45Z",
+    "latitude": 32.27032,
+    "longitude": -117.25243
+  },
+  {
+    "timestamp": "2015-07-27T13:01:57Z",
+    "latitude": 32.26863,
+    "longitude": -117.23894999999999
+  },
+  {
+    "timestamp": "2015-07-27T13:11:46Z",
+    "latitude": 32.26445,
+    "longitude": -117.23369
+  },
+  {
+    "timestamp": "2015-07-27T14:37:20Z",
+    "latitude": 32.24109,
+    "longitude": -117.22280999999998
+  },
+  {
+    "timestamp": "2015-07-27T14:47:49Z",
+    "latitude": 32.2367,
+    "longitude": -117.18821
+  },
+  {
+    "timestamp": "2015-07-27T14:48:34Z",
+    "latitude": 32.22442,
+    "longitude": -117.18457999999998
+  },
+  {
+    "timestamp": "2015-07-27T15:49:34Z",
+    "latitude": 32.21525,
+    "longitude": -117.15485000000001
+  },
+  {
+    "timestamp": "2015-07-27T17:26:14Z",
+    "latitude": 32.1406,
+    "longitude": -117.10906
+  },
+  {
+    "timestamp": "2015-07-27T18:25:30Z",
+    "latitude": 32.2091,
+    "longitude": -117.10567
+  },
+  {
+    "timestamp": "2015-07-27T19:11:58Z",
+    "latitude": 32.1548,
+    "longitude": -117.06439
+  },
+  {
+    "timestamp": "2015-07-27T20:23:56Z",
+    "latitude": 32.22837,
+    "longitude": -117.00879
+  },
+  {
+    "timestamp": "2015-07-27T22:09:04Z",
+    "latitude": 32.23691,
+    "longitude": -116.96044
+  },
+  {
+    "timestamp": "2015-07-27T22:50:31Z",
+    "latitude": 32.22908,
+    "longitude": -116.91572
+  },
+  {
+    "timestamp": "2015-07-27T23:43:56Z",
+    "latitude": 32.22409,
+    "longitude": -116.89931000000001
+  },
+  {
+    "timestamp": "2015-07-28T00:10:12Z",
+    "latitude": 32.06679,
+    "longitude": -117.0669
+  },
+  {
+    "timestamp": "2015-07-28T00:22:36Z",
+    "latitude": 32.05958,
+    "longitude": -116.97009
+  },
+  {
+    "timestamp": "2015-07-28T01:20:48Z",
+    "latitude": 32.0553,
+    "longitude": -117.00062
+  },
+  {
+    "timestamp": "2015-07-28T01:58:35Z",
+    "latitude": 32.0327,
+    "longitude": -117.01585
+  },
+  {
+    "timestamp": "2015-07-28T02:06:28Z",
+    "latitude": 32.04263,
+    "longitude": -116.98221999999998
+  },
+  {
+    "timestamp": "2015-07-28T03:07:40Z",
+    "latitude": 32.01113,
+    "longitude": -117.03754
+  },
+  {
+    "timestamp": "2015-07-28T03:08:02Z",
+    "latitude": 32.01145,
+    "longitude": -117.03847000000002
+  },
+  {
+    "timestamp": "2015-07-28T04:44:35Z",
+    "latitude": 32.00199,
+    "longitude": -117.0026
+  },
+  {
+    "timestamp": "2015-07-28T06:28:37Z",
+    "latitude": 31.98045,
+    "longitude": -117.02539999999999
+  },
+  {
+    "timestamp": "2015-07-28T08:46:15Z",
+    "latitude": 31.97072,
+    "longitude": -116.94128999999998
+  },
+  {
+    "timestamp": "2015-07-28T10:28:58Z",
+    "latitude": 31.93131,
+    "longitude": -116.94492
+  },
+  {
+    "timestamp": "2015-07-28T12:11:18Z",
+    "latitude": 31.9093,
+    "longitude": -116.93405000000001
+  },
+  {
+    "timestamp": "2015-07-28T12:38:33Z",
+    "latitude": 31.92261,
+    "longitude": -116.90448
+  },
+  {
+    "timestamp": "2015-07-28T12:40:31Z",
+    "latitude": 31.91402,
+    "longitude": -116.91655
+  },
+  {
+    "timestamp": "2015-07-28T12:56:01Z",
+    "latitude": 31.90507,
+    "longitude": -116.91109
+  },
+  {
+    "timestamp": "2015-07-28T14:18:01Z",
+    "latitude": 31.92959,
+    "longitude": -116.90084999999999
+  },
+  {
+    "timestamp": "2015-07-28T14:18:02Z",
+    "latitude": 31.91556,
+    "longitude": -116.91465
+  },
+  {
+    "timestamp": "2015-07-28T17:14:30Z",
+    "latitude": 31.94067,
+    "longitude": -116.92815999999999
+  },
+  {
+    "timestamp": "2015-07-28T18:46:25Z",
+    "latitude": 31.95044,
+    "longitude": -116.91044
+  },
+  {
+    "timestamp": "2015-07-28T20:14:27Z",
+    "latitude": 31.95701,
+    "longitude": -116.90439
+  },
+  {
+    "timestamp": "2015-07-28T21:48:27Z",
+    "latitude": 31.90815,
+    "longitude": -116.82924
+  },
+  {
+    "timestamp": "2015-07-28T23:54:06Z",
+    "latitude": 31.89227,
+    "longitude": -116.79282999999998
+  },
+  {
+    "timestamp": "2015-07-29T00:16:09Z",
+    "latitude": 31.88507,
+    "longitude": -116.8255
+  },
+  {
+    "timestamp": "2015-07-29T00:55:59Z",
+    "latitude": 31.87221,
+    "longitude": -116.82882999999998
+  },
+  {
+    "timestamp": "2015-07-29T01:35:03Z",
+    "latitude": 31.87461,
+    "longitude": -116.86132
+  },
+  {
+    "timestamp": "2015-07-29T01:57:21Z",
+    "latitude": 31.85888,
+    "longitude": -116.85462000000001
+  },
+  {
+    "timestamp": "2015-07-29T02:32:25Z",
+    "latitude": 31.85794,
+    "longitude": -116.82972000000001
+  },
+  {
+    "timestamp": "2015-07-29T04:23:56Z",
+    "latitude": 31.84462,
+    "longitude": -116.78521
+  },
+  {
+    "timestamp": "2015-07-29T05:21:07Z",
+    "latitude": 31.81522,
+    "longitude": -116.79599000000002
+  },
+  {
+    "timestamp": "2015-07-29T06:08:19Z",
+    "latitude": 31.82761,
+    "longitude": -116.84153
+  },
+  {
+    "timestamp": "2015-07-29T08:37:47Z",
+    "latitude": 31.79768,
+    "longitude": -116.85834
+  },
+  {
+    "timestamp": "2015-07-29T10:12:16Z",
+    "latitude": 31.74876,
+    "longitude": -116.82002
+  },
+  {
+    "timestamp": "2015-07-29T11:55:44Z",
+    "latitude": 31.73367,
+    "longitude": -116.79590999999999
+  },
+  {
+    "timestamp": "2015-07-29T12:06:27Z",
+    "latitude": 31.73124,
+    "longitude": -116.80147
+  },
+  {
+    "timestamp": "2015-07-29T12:10:28Z",
+    "latitude": 31.73041,
+    "longitude": -116.79437999999999
+  },
+  {
+    "timestamp": "2015-07-29T12:40:15Z",
+    "latitude": 31.70904,
+    "longitude": -116.79296
+  },
+  {
+    "timestamp": "2015-07-29T13:45:45Z",
+    "latitude": 31.69536,
+    "longitude": -116.78646
+  },
+  {
+    "timestamp": "2015-07-29T13:46:36Z",
+    "latitude": 31.68895,
+    "longitude": -116.78644
+  },
+  {
+    "timestamp": "2015-07-29T14:25:58Z",
+    "latitude": 31.66579,
+    "longitude": -116.76562000000001
+  },
+  {
+    "timestamp": "2015-07-29T16:51:32Z",
+    "latitude": 31.60865,
+    "longitude": -116.72773000000001
+  },
+  {
+    "timestamp": "2015-07-29T17:40:32Z",
+    "latitude": 31.587,
+    "longitude": -116.72643
+  },
+  {
+    "timestamp": "2015-07-29T18:33:36Z",
+    "latitude": 31.63068,
+    "longitude": -116.74811
+  },
+  {
+    "timestamp": "2015-07-29T19:59:31Z",
+    "latitude": 31.65342,
+    "longitude": -116.77411999999998
+  },
+  {
+    "timestamp": "2015-07-29T21:44:52Z",
+    "latitude": 31.77766,
+    "longitude": -116.75549000000001
+  },
+  {
+    "timestamp": "2015-07-29T23:22:25Z",
+    "latitude": 31.84246,
+    "longitude": -116.86354
+  },
+  {
+    "timestamp": "2015-07-30T00:58:49Z",
+    "latitude": 31.8762,
+    "longitude": -116.89015999999998
+  },
+  {
+    "timestamp": "2015-07-30T01:52:14Z",
+    "latitude": 31.92383,
+    "longitude": -116.89712
+  },
+  {
+    "timestamp": "2015-07-30T02:02:52Z",
+    "latitude": 31.96109,
+    "longitude": -116.89433
+  },
+  {
+    "timestamp": "2015-07-30T03:43:37Z",
+    "latitude": 32.01698,
+    "longitude": -116.92351
+  },
+  {
+    "timestamp": "2015-07-30T04:08:57Z",
+    "latitude": 31.97718,
+    "longitude": -116.90295
+  },
+  {
+    "timestamp": "2015-07-30T05:01:41Z",
+    "latitude": 31.98154,
+    "longitude": -116.90489
+  },
+  {
+    "timestamp": "2015-07-30T05:46:33Z",
+    "latitude": 31.99414,
+    "longitude": -116.9743
+  },
+  {
+    "timestamp": "2015-07-30T10:00:49Z",
+    "latitude": 31.92939,
+    "longitude": -116.93707
+  },
+  {
+    "timestamp": "2015-07-30T11:42:14Z",
+    "latitude": 31.95949,
+    "longitude": -116.98435
+  },
+  {
+    "timestamp": "2015-07-30T11:51:59Z",
+    "latitude": 31.98492,
+    "longitude": -116.97183000000001
+  },
+  {
+    "timestamp": "2015-07-30T12:31:17Z",
+    "latitude": 31.99441,
+    "longitude": -116.97021000000001
+  },
+  {
+    "timestamp": "2015-07-30T13:12:52Z",
+    "latitude": 32.0207,
+    "longitude": -117.00591
+  },
+  {
+    "timestamp": "2015-07-30T13:20:59Z",
+    "latitude": 32.02423,
+    "longitude": -117.00952999999998
+  },
+  {
+    "timestamp": "2015-07-30T14:11:10Z",
+    "latitude": 32.06058,
+    "longitude": -117.02442000000002
+  },
+  {
+    "timestamp": "2015-07-30T14:52:48Z",
+    "latitude": 32.08165,
+    "longitude": -117.03804
+  },
+  {
+    "timestamp": "2015-07-30T15:02:52Z",
+    "latitude": 32.09917,
+    "longitude": -117.05671000000001
+  },
+  {
+    "timestamp": "2015-07-30T16:27:44Z",
+    "latitude": 32.16496,
+    "longitude": -117.0718
+  },
+  {
+    "timestamp": "2015-07-30T17:23:49Z",
+    "latitude": 32.20024,
+    "longitude": -117.09679
+  },
+  {
+    "timestamp": "2015-07-30T18:11:30Z",
+    "latitude": 32.22576,
+    "longitude": -117.11451
+  },
+  {
+    "timestamp": "2015-07-30T19:50:18Z",
+    "latitude": 32.21254,
+    "longitude": -117.14568
+  },
+  {
+    "timestamp": "2015-07-30T21:24:30Z",
+    "latitude": 32.23761,
+    "longitude": -117.16978
+  },
+  {
+    "timestamp": "2015-07-30T23:10:39Z",
+    "latitude": 32.27242,
+    "longitude": -117.25851
+  },
+  {
+    "timestamp": "2015-07-30T23:49:09Z",
+    "latitude": 32.28755,
+    "longitude": -117.27945
+  },
+  {
+    "timestamp": "2015-07-31T00:43:50Z",
+    "latitude": 32.32447,
+    "longitude": -117.31765000000001
+  },
+  {
+    "timestamp": "2015-07-31T01:36:32Z",
+    "latitude": 32.34979,
+    "longitude": -117.34875
+  },
+  {
+    "timestamp": "2015-07-31T01:36:57Z",
+    "latitude": 32.35407,
+    "longitude": -117.3218
+  },
+  {
+    "timestamp": "2015-07-31T02:21:41Z",
+    "latitude": 32.36468,
+    "longitude": -117.32830999999999
+  },
+  {
+    "timestamp": "2015-07-31T03:07:09Z",
+    "latitude": 32.41557,
+    "longitude": -117.3168
+  },
+  {
+    "timestamp": "2015-07-31T03:48:39Z",
+    "latitude": 32.44144,
+    "longitude": -117.32161000000002
+  },
+  {
+    "timestamp": "2015-07-31T04:42:06Z",
+    "latitude": 32.46574,
+    "longitude": -117.32887
+  },
+  {
+    "timestamp": "2015-07-31T05:26:10Z",
+    "latitude": 32.49319,
+    "longitude": -117.33652000000001
+  },
+  {
+    "timestamp": "2015-07-31T09:56:20Z",
+    "latitude": 32.67588,
+    "longitude": -117.43882000000002
+  },
+  {
+    "timestamp": "2015-07-31T11:38:32Z",
+    "latitude": 32.71598,
+    "longitude": -117.47439
+  },
+  {
+    "timestamp": "2015-07-31T12:17:40Z",
+    "latitude": 32.78412,
+    "longitude": -117.50936999999999
+  },
+  {
+    "timestamp": "2015-07-31T12:47:49Z",
+    "latitude": 32.81203,
+    "longitude": -117.55214000000001
+  },
+  {
+    "timestamp": "2015-07-31T12:57:07Z",
+    "latitude": 32.81072,
+    "longitude": -117.55176
+  },
+  {
+    "timestamp": "2015-07-31T13:55:11Z",
+    "latitude": 32.87094,
+    "longitude": -117.59571
+  },
+  {
+    "timestamp": "2015-07-31T14:20:02Z",
+    "latitude": 32.87251,
+    "longitude": -117.59687
+  },
+  {
+    "timestamp": "2015-07-31T14:41:02Z",
+    "latitude": 32.89193,
+    "longitude": -117.61061000000001
+  },
+  {
+    "timestamp": "2015-07-31T16:07:20Z",
+    "latitude": 32.97057,
+    "longitude": -117.62932999999998
+  },
+  {
+    "timestamp": "2015-07-31T16:58:05Z",
+    "latitude": 33.01919,
+    "longitude": -117.65771000000001
+  },
+  {
+    "timestamp": "2015-07-31T17:45:00Z",
+    "latitude": 33.03639,
+    "longitude": -117.53654
+  },
+  {
+    "timestamp": "2015-07-31T18:46:45Z",
+    "latitude": 33.02641,
+    "longitude": -117.66086000000001
+  },
+  {
+    "timestamp": "2015-07-31T21:15:19Z",
+    "latitude": 33.21126,
+    "longitude": -117.77877000000001
+  },
+  {
+    "timestamp": "2015-07-31T23:00:05Z",
+    "latitude": 33.3124,
+    "longitude": -117.85174999999998
+  },
+  {
+    "timestamp": "2015-07-31T23:44:44Z",
+    "latitude": 33.35056,
+    "longitude": -117.86918
+  },
+  {
+    "timestamp": "2015-08-01T00:18:33Z",
+    "latitude": 33.38396,
+    "longitude": -117.88499000000002
+  },
+  {
+    "timestamp": "2015-08-01T00:59:52Z",
+    "latitude": 33.42292,
+    "longitude": -117.92847999999998
+  },
+  {
+    "timestamp": "2015-08-01T01:25:01Z",
+    "latitude": 33.44681,
+    "longitude": -117.94177000000002
+  },
+  {
+    "timestamp": "2015-08-01T01:50:58Z",
+    "latitude": 33.46117,
+    "longitude": -117.90992
+  },
+  {
+    "timestamp": "2015-08-01T02:37:21Z",
+    "latitude": 33.47552,
+    "longitude": -118.05469
+  },
+  {
+    "timestamp": "2015-08-01T03:25:09Z",
+    "latitude": 33.50584,
+    "longitude": -118.07433
+  },
+  {
+    "timestamp": "2015-08-01T05:02:26Z",
+    "latitude": 33.54564,
+    "longitude": -118.18968999999998
+  },
+  {
+    "timestamp": "2015-08-01T06:47:12Z",
+    "latitude": 33.61473,
+    "longitude": -118.28631999999999
+  },
+  {
+    "timestamp": "2015-08-01T09:39:56Z",
+    "latitude": 33.6549,
+    "longitude": -118.41349
+  },
+  {
+    "timestamp": "2015-08-01T11:26:39Z",
+    "latitude": 33.72441,
+    "longitude": -118.50344000000001
+  },
+  {
+    "timestamp": "2015-08-01T12:06:34Z",
+    "latitude": 33.74436,
+    "longitude": -118.53390999999999
+  },
+  {
+    "timestamp": "2015-08-01T12:15:05Z",
+    "latitude": 33.76332,
+    "longitude": -118.55561
+  },
+  {
+    "timestamp": "2015-08-01T12:38:51Z",
+    "latitude": 33.78031,
+    "longitude": -118.54966999999999
+  },
+  {
+    "timestamp": "2015-08-01T13:53:46Z",
+    "latitude": 33.84472,
+    "longitude": -118.61442
+  },
+  {
+    "timestamp": "2015-08-01T14:17:31Z",
+    "latitude": 33.85843,
+    "longitude": -118.66149999999999
+  },
+  {
+    "timestamp": "2015-08-01T15:31:43Z",
+    "latitude": 33.91175,
+    "longitude": -118.72453000000002
+  },
+  {
+    "timestamp": "2015-08-01T16:40:05Z",
+    "latitude": 33.95717,
+    "longitude": -118.7876
+  },
+  {
+    "timestamp": "2015-08-01T17:33:50Z",
+    "latitude": 33.99846,
+    "longitude": -118.84813
+  },
+  {
+    "timestamp": "2015-08-01T18:21:31Z",
+    "latitude": 34.02361,
+    "longitude": -118.9186
+  },
+  {
+    "timestamp": "2015-08-01T19:07:02Z",
+    "latitude": 34.00129,
+    "longitude": -118.77962
+  },
+  {
+    "timestamp": "2015-08-01T21:04:31Z",
+    "latitude": 34.03594,
+    "longitude": -118.82631
+  },
+  {
+    "timestamp": "2015-08-01T22:44:16Z",
+    "latitude": 34.06236,
+    "longitude": -118.95288
+  },
+  {
+    "timestamp": "2015-08-01T23:32:14Z",
+    "latitude": 34.04538,
+    "longitude": -119.09881000000001
+  },
+  {
+    "timestamp": "2015-08-01T23:53:16Z",
+    "latitude": 34.05454,
+    "longitude": -119.12756999999999
+  },
+  {
+    "timestamp": "2015-08-02T01:11:56Z",
+    "latitude": 34.03934,
+    "longitude": -119.22404
+  },
+  {
+    "timestamp": "2015-08-02T01:26:39Z",
+    "latitude": 34.06015,
+    "longitude": -119.22412
+  },
+  {
+    "timestamp": "2015-08-02T02:11:05Z",
+    "latitude": 34.04125,
+    "longitude": -119.29449
+  },
+  {
+    "timestamp": "2015-08-02T03:46:43Z",
+    "latitude": 34.05143,
+    "longitude": -119.37504000000001
+  },
+  {
+    "timestamp": "2015-08-02T04:44:44Z",
+    "latitude": 34.04297,
+    "longitude": -119.45122
+  },
+  {
+    "timestamp": "2015-08-02T05:46:16Z",
+    "latitude": 34.04324,
+    "longitude": -119.52634
+  },
+  {
+    "timestamp": "2015-08-02T09:27:49Z",
+    "latitude": 34.04224,
+    "longitude": -119.48962
+  },
+  {
+    "timestamp": "2015-08-02T13:22:15Z",
+    "latitude": 33.90068,
+    "longitude": -120.04435999999998
+  },
+  {
+    "timestamp": "2015-08-02T13:48:21Z",
+    "latitude": 33.77154,
+    "longitude": -119.83472999999998
+  },
+  {
+    "timestamp": "2015-08-02T14:59:51Z",
+    "latitude": 33.7559,
+    "longitude": -119.93489
+  },
+  {
+    "timestamp": "2015-08-02T17:12:54Z",
+    "latitude": 33.73942,
+    "longitude": -120.11327
+  }
+]

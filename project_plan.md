@@ -61,6 +61,7 @@ Source: [project_description.md](./project_description.md). Each task is sized f
 - **Done when:** tests against recorded fixture responses (no network in tests) verify parsing, `since` filtering, auth failure, empty response, and HTTP errors raising a typed `CollectorError`; no credentials in the repo.
 
 ### Task 6: Additional collector(s) (only if Task 1 required them)
+- **Status:** N/A. Task 1 verified Movebank live and Movebank Data Repository access; no additional provider is required.
 - **Depends on:** 5
 - **Do:** Implement one collector per extra provider using the same interface. Skip this task (mark N/A) if Movebank alone covers the selection.
 - **Done when:** same criteria as Task 5, plus registry entry.
@@ -76,11 +77,13 @@ Source: [project_description.md](./project_description.md). Each task is sized f
 - **Done when:** tests cover status boundaries (exactly at each threshold), forced historical, antimeridian crossing, a single point (0 km), and a known-distance sample within 0.5 % of the expected value.
 
 ### Task 9: Pipeline orchestration (`main.py`)
+- **Status:** Complete.
 - **Depends on:** 4, 5, 7, 8
 - **Do:** For each configured animal: fetch → merge → compute status/distance → write `data/positions/<id>.json`; then write `data/animals.json`. If one animal's/source's fetch fails, log it, keep prior data, continue with the others, and exit non-zero only if every source fails or the output is invalid. Add `--data-dir`, `--dry-run`, `--now` options. Validate output against the schemas before writing.
 - **Done when:** an integration test with mocked collectors verifies: normal run, one failing source (prior data preserved), all failing (non-zero exit), and idempotency (two runs with the same input produce byte-identical files except `fetched_at`). Running it against real data for the selected animals produces valid files committed under `data/`.
 
 ### Task 10: Seed data and images
+- **Status:** Complete.
 - **Depends on:** 9
 - **Do:** Generate the initial real `data/` output. Add animal images (licence-compatible, resized, e.g. ≤ 800 px, WebP/JPEG) under `data/images/` or the frontend assets, with credits in `animals.json`.
 - **Done when:** every animal has an image, a credit/licence line, and ≥ 30 positions; total `data/` size is documented and < 10 MB.
