@@ -92,6 +92,31 @@ def test_normal_run_writes_history_and_animals(tmp_path) -> None:
     assert animals[0]["position_file"] == "positions/test-animal.json"
 
 
+def test_animal_facts_are_written_to_output(tmp_path) -> None:
+    config_path = tmp_path / "animals.json"
+    data_dir = tmp_path / "data"
+    facts = {"diet": "Krill", "native_range": "All oceans", "fun_fact": "Sings songs."}
+    write_config(config_path, [{**animal_record(), **facts}])
+
+    class NormalCollector(StaticCollectorType):
+        def __init__(self) -> None:
+            super().__init__(positions=[position(10)])
+
+    registry = CollectorRegistry()
+    registry.register("movebank", NormalCollector)
+
+    exit_code = run_pipeline(
+        config_path=config_path,
+        data_dir=data_dir,
+        now=datetime(2026, 1, 31, tzinfo=timezone.utc),
+        registry=registry,
+    )
+
+    assert exit_code == 0
+    animals = json.loads((data_dir / "animals.json").read_text(encoding="utf-8"))
+    assert {key: animals[0][key] for key in facts} == facts
+
+
 def test_one_fetch_failure_preserves_prior_history(tmp_path) -> None:
     config_path = tmp_path / "animals.json"
     data_dir = tmp_path / "data"

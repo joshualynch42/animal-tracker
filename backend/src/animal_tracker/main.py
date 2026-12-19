@@ -104,6 +104,9 @@ def serialize_animal(animal: Animal) -> dict[str, object]:
         "source": animal.source,
         "distance_km": animal.distance_km,
         "image_credit": animal.image_credit,
+        "diet": animal.diet,
+        "native_range": animal.native_range,
+        "fun_fact": animal.fun_fact,
         "fetched_at": animal.fetched_at.isoformat().replace("+00:00", "Z"),
     }
 
@@ -179,6 +182,9 @@ def run_pipeline(
             source=animal_config.source,
             distance_km=compute_distance_km(merged),
             image_credit=animal_config.image_credit,
+            diet=animal_config.diet,
+            native_range=animal_config.native_range,
+            fun_fact=animal_config.fun_fact,
             fetched_at=now,
         )
         animals_payload.append(serialize_animal(animal))

@@ -1,0 +1,64 @@
+<main class="tracker" (pointerdown)="notifyInteraction()">
+  <header class="tracker__header">
+    <div class="tracker__brand">
+      <p class="tracker__eyebrow">Animal tracking</p>
+      <h1>{{ title }}</h1>
+    </div>
+
+    @if (selectedAnimal(); as animal) {
+      <div class="tracker__identity">
+        <p>{{ animal.species }}</p>
+        <h2>{{ animal.name }}</h2>
+      </div>
+      <app-status-badge
+        [status]="animal.status"
+        [lastUpdated]="latestPosition()?.timestamp ?? animal.last_updated"
+      />
+    }
+
+    <div class="tracker__controls">
+      @if (store.isOffline()) {
+        <p class="tracker__offline" role="status">
+          <i class="pi pi-cloud-download" aria-hidden="true"></i>
+          Saved data
+        </p>
+      }
+      <p class="tracker__refreshed">{{ formatRefreshed() }}</p>
+      <button
+        type="button"
+        class="tracker__cycle"
+        [attr.aria-pressed]="autoCycle.enabled()"
+        [attr.title]="autoCycle.enabled() ? 'Auto-cycles every 30 seconds after 60 seconds of inactivity' : 'Turn on auto-cycle: changes animals every 30 seconds after 60 seconds of inactivity'"
+        (click)="toggleAutoCycle(); $event.stopPropagation()"
+      >
+        <i class="pi" [class.pi-play]="!autoCycle.enabled()" [class.pi-pause]="autoCycle.enabled()" aria-hidden="true"></i>
+        {{ autoCycle.enabled() ? 'Auto-cycle on' : 'Auto-cycle off' }}
+      </button>
+    </div>
+  </header>
+
+  <section class="tracker__map" aria-label="Tracking map">
+    <app-map
+      [positions]="store.positions()"
+      [latestPosition]="latestPosition()"
+      [status]="selectedAnimal()?.status ?? 'historical'"
+      [animalId]="store.selectedAnimalId()"
+      [mapLabel]="selectedAnimal() ? selectedAnimal()!.name + ' tracking map' : 'Animal tracking map'"
+    />
+  </section>
+
+  <footer class="tracker__bottom">
+    <app-animal-info-panel
+      [animal]="selectedAnimal()"
+      [latestPosition]="latestPosition()"
+    />
+    <app-animal-selector
+      [animals]="store.visibleAnimals()"
+      [allAnimals]="store.sortedAnimals()"
+      [hiddenAnimalIds]="store.hiddenAnimalIds()"
+      [selectedAnimalId]="store.selectedAnimalId()"
+      (selected)="selectAnimal($event)"
+      (visibilityChanged)="setAnimalVisible($event)"
+    />
+  </footer>
+</main>

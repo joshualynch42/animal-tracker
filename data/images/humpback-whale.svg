@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Humpback whale illustration">
-  <rect width="800" height="600" fill="#10253e"/>
-  <path d="M80 335c160-120 410-125 600 20-125 135-430 150-600-20z" fill="#4e7088"/>
-  <path d="M665 355c65-70 95-48 105 15-40 38-75 42-105 18z" fill="#4e7088"/>
-  <path d="M330 430c-25 70-90 100-145 125m310-145c30 75 95 105 150 130" fill="none" stroke="#4e7088" stroke-width="28" stroke-linecap="round"/>
-  <circle cx="170" cy="330" r="7" fill="#101820"/>
-</svg>

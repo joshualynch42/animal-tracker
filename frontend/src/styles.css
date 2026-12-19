@@ -1,0 +1,47 @@
+@import "primeicons/primeicons.css";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --color-ocean: #07111f;
+  --color-ocean-deep: #040a12;
+  --color-surface: #0d1b2a;
+  --color-surface-raised: #12243a;
+  --color-border: rgba(148, 163, 184, 0.18);
+  --color-text: #edf5f7;
+  --color-text-muted: #9fb0bd;
+  --color-accent: #67c7c5;
+  --color-accent-warm: #f2b56b;
+  --color-recent: #67c7a8;
+  --color-stale: #f2b56b;
+  --color-historical: #8e9baa;
+  --font-display: "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Segoe UI", "Helvetica Neue", sans-serif;
+  --space-2: 0.5rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --shadow-soft: 0 1.25rem 4rem rgba(0, 0, 0, 0.28);
+  color-scheme: dark;
+  font-family: var(--font-body);
+  background: var(--color-ocean);
+  color: var(--color-text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

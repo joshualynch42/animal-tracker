@@ -93,41 +93,49 @@ Source: [project_description.md](./project_description.md). Each task is sized f
 ## Phase 2 – Frontend
 
 ### Task 11: Scaffold the Angular app
+- **Status:** Complete.
 - **Depends on:** none
 - **Do:** Create `frontend/` using Angular (latest stable), standalone components, strict TypeScript, signals. Install PrimeNG, PrimeIcons, MapLibre GL JS. Configure a dark custom theme (CSS variables for navy palette, accent colours, typography) in a global stylesheet. Add `environment`/config for the data base URL and the refresh interval.
 - **Done when:** `ng build`, `ng lint`, `ng test` pass; the app serves a blank themed page; the PrimeNG theme is applied only where used.
 
 ### Task 12: Frontend models and data service
+- **Status:** Complete.
 - **Depends on:** 3, 11
 - **Do:** TypeScript interfaces matching the contract (`Animal`, `Position`, `TrackingStatus`). `AnimalDataService` using `HttpClient` to load `animals.json` and per-animal position files lazily, with cache-busting/`no-cache` handling and a typed error result.
 - **Done when:** unit tests (HttpTestingController) verify the happy path, a 404, malformed JSON, and that positions load only when requested.
 
 ### Task 13: Application state store (signals)
+- **Status:** Complete.
 - **Depends on:** 12
 - **Do:** A `TrackerStore` with signals: `animals`, `selectedAnimalId`, `positions`, `lastRefreshed`, `isOffline/error`. Select a featured animal by default (the most recent non-historical animal; configurable). Periodic refresh (15–30 min, configurable) that preserves the selection and keeps the last good data on failure.
 - **Done when:** tests (fake timers) verify: default selection, selection retained after refresh, last good data retained after a failed refresh, `lastRefreshed` updated only on success.
 
 ### Task 14: Map component
+- **Status:** Complete.
 - **Depends on:** 11
 - **Do:** A `MapComponent` wrapping MapLibre. Inputs: positions array, latest position, status. Features: muted navy ocean style (a free vector/raster source with attribution, defined in one style config file), trail line with a fading gradient for older points (line-gradient or segmented opacity), highlighted/pulsing marker for the latest position (pulse reduced or disabled for Stale/Historical), `flyTo`/`fitBounds` on animal change, handles antimeridian-crossing trails, no heavy controls, map instance created once and sources updated rather than recreated.
 - **Done when:** the component renders without console errors in a browser against sample data; changing inputs updates the layers without re-creating the map (verified by a test spy or manual check); attribution visible; works with touch pan/zoom.
 
 ### Task 15: Information panel and status badge
+- **Status:** Complete.
 - **Depends on:** 12
 - **Do:** Components `AnimalInfoPanel` and `StatusBadge`. Show photo, name, species, status (Recent/Stale/Historical with distinct subtle colours and wording that never implies "live" for old data, e.g. "Last seen 12 days ago"), latest lat/lon, formatted last recorded timestamp, optional distance, source, image credit. Hide missing optional fields cleanly.
 - **Done when:** component tests verify each status renders its label/class, missing image/distance fallback, and relative-time wording for each status.
 
 ### Task 16: Animal selector
+- **Status:** Complete.
 - **Depends on:** 12
 - **Do:** A horizontally swipeable/scrollable list of animal cards (PrimeIcons or thumbnails, name), with a visibly active item, ≥ 44 px touch targets, and a "Back to featured" control.
 - **Done when:** component tests verify selection emits the id, the active state, and the reset action; manual check shows swipe scrolling works with touch emulation.
 
 ### Task 17: Main layout and composition
+- **Status:** Complete.
 - **Depends on:** 13, 14, 15, 16
 - **Do:** Compose the page as in the concept image: header (title, animal name/species, status badge), map taking ~70–80 % of the height, info row, selector. Responsive for 10.1" tablet (landscape and portrait, ~1280×800 and 800×1280) and other touch sizes; full-screen kiosk-friendly (no scrollbars, no text selection, safe-area handling). Show "last refreshed" and an unobtrusive offline indicator. Optional settings dialog (PrimeNG Dialog) for auto-cycle toggle and interval.
 - **Done when:** with the seeded data, selecting an animal updates the map and the panel; the map occupies 70–80 % of the viewport in both orientations (screenshot check at 1280×800, 800×1280, 1920×1080); no horizontal overflow; Lighthouse accessibility score ≥ 90.
 
 ### Task 18: Auto-cycle and offline robustness
+- **Status:** Complete.
 - **Depends on:** 17
 - **Do:** Optional auto-cycling after an inactivity period (off by default, persisted in `localStorage`, paused on touch). Offline handling: keep showing the last data, display the offline indicator and the last-refreshed time; resume on reconnect. Optionally add an Angular service worker to cache the app shell and last data.
 - **Done when:** tests verify cycling starts only when enabled, stops on interaction, and resumes after inactivity; simulating offline in dev tools keeps the UI populated with the indicator shown, and it recovers when back online.

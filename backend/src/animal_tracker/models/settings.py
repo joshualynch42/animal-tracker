@@ -25,6 +25,9 @@ class AnimalConfig(BaseModel):
     individual_local_identifier: str | None = None
     image_url: str | None = None
     image_credit: str | None = None
+    diet: str | None = None
+    native_range: str | None = None
+    fun_fact: str | None = None
     thresholds: StatusThresholds | None = None
     force_historical: bool = False
     max_points: int | None = Field(default=None, ge=1)

@@ -39,6 +39,9 @@ class Animal(BaseModel):
     source: str = Field(min_length=1)
     distance_km: float | None = Field(default=None, ge=0)
     image_credit: str | None = None
+    diet: str | None = None
+    native_range: str | None = None
+    fun_fact: str | None = None
     fetched_at: datetime
 
     @model_validator(mode="before")
