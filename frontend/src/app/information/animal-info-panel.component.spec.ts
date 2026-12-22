@@ -62,7 +62,7 @@ describe('AnimalInfoPanelComponent', () => {
 
     const element = fixture.nativeElement as HTMLElement;
     expect(element.querySelector('img')?.getAttribute('src')).toBe(
-      '/data/images/green-turtle.jpg',
+      'data/images/green-turtle.jpg',
     );
     expect(element.textContent).toContain('1,234.5 km');
     expect(element.textContent).toContain('Seagrass and algae');

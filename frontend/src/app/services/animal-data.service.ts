@@ -1,9 +1,9 @@
 import { HttpClient, HttpErrorResponse, HttpHeaders } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { catchError, map, Observable, of } from 'rxjs';
-import { environment } from '../../environments/environment';
 import { DataResult } from '../models/data-result';
 import { Animal, Position } from '../models/tracking';
+import { resolveDataPath } from '../utils/data-paths';
 
 @Injectable({ providedIn: 'root' })
 export class AnimalDataService {
@@ -21,15 +21,14 @@ export class AnimalDataService {
     relativePath: string,
     validator: (value: unknown) => value is T,
   ): Observable<DataResult<T>> {
-    const baseUrl = environment.dataBaseUrl.replace(/\/$/, '');
-    const separator = relativePath.includes('?') ? '&' : '?';
-    const url = `${baseUrl}/${relativePath}${separator}_=${Date.now()}`;
+    const url = new URL(resolveDataPath(relativePath), document.baseURI);
+    url.searchParams.set('_', String(Date.now()));
     const headers = new HttpHeaders({
       'Cache-Control': 'no-cache',
       'Pragma': 'no-cache',
     });
 
-    return this.http.get<unknown>(url, { headers }).pipe(
+    return this.http.get<unknown>(url.toString(), { headers }).pipe(
       map((value): DataResult<T> => {
         if (validator(value)) {
           return { ok: true, data: value };

@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { Animal, Position } from '../models/tracking';
 import { StatusBadgeComponent } from '../status/status-badge.component';
+import { resolveImagePath } from '../utils/data-paths';
 import { formatTimestamp } from '../utils/format-timestamp';
 
 @Component({
@@ -191,10 +192,7 @@ export class AnimalInfoPanelComponent {
   readonly animal = input<Animal | null>(null);
   readonly latestPosition = input<Position | null>(null);
   protected readonly formatTimestamp = formatTimestamp;
-
-  resolveImageUrl(imageUrl: string): string {
-    return imageUrl.startsWith('/') ? imageUrl : `/data/${imageUrl}`;
-  }
+  protected readonly resolveImageUrl = resolveImagePath;
 
   formatLatitude(latitude: number): string {
     return `${Math.abs(latitude).toFixed(4)}°${latitude >= 0 ? 'N' : 'S'}`;

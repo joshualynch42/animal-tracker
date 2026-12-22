@@ -119,9 +119,28 @@ npm run lint
 npm test
 ```
 
-The Angular development server serves the feed from `frontend/public/data` at `/data`. Production
-builds copy the same feed into `dist/frontend/browser/data`. There is no separate copy to keep in
-sync.
+The frontend requests the feed relative to the page's base URL (`data/animals.json`,
+`data/positions/<id>.json`, `data/images/<file>`), so the same build works at `/` locally and under
+a sub-path on GitHub Pages. The Angular development server serves `frontend/public/data` at
+`/data`. Production builds copy the same feed into `dist/frontend/browser/data`. There is no
+separate copy to keep in sync.
+
+## Deployment
+
+The frontend deploys to GitHub Pages from `.github/workflows/deploy-pages.yml`, at
+`https://<owner>.github.io/<repo-name>/`.
+
+- **Pages source:** in *Settings > Pages > Build and deployment*, set Source to **GitHub Actions**
+  before the first run. Pages on a private repository requires a paid GitHub plan.
+- **Triggers:** pushes to `main` that change `frontend/**` or the workflow file, and manual runs
+  from *Actions > Deploy frontend to GitHub Pages > Run workflow*.
+- **Build:** the build job runs `npm ci`, `npm run lint`, `npm test` and
+  `npm run build -- --base-href "/<repo-name>/"`. The base href comes from the repository name,
+  so renaming the repository changes the site path.
+- **Data:** the feed is deployed from git. `frontend/public/data/` is committed and copied into the
+  build, so a data change reaches the site only after it is committed to `main`.
+- **Secrets:** the deploy needs none; it uses the built-in `GITHUB_TOKEN`. Secrets for the daily
+  data update will be listed here when that workflow is added.
 
 ## Frontend data and refresh state
 

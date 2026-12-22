@@ -35,7 +35,7 @@ describe('AnimalDataService', () => {
 
     const animalPromise = firstValueFrom(service.loadAnimals());
     const animalRequest = http.expectOne((request) =>
-      request.url.startsWith('/data/animals.json'));
+      request.url.includes('data/animals.json'));
     animalRequest.flush(animals);
     await expect(animalPromise).resolves.toEqual({ ok: true, data: animals });
 
@@ -46,7 +46,7 @@ describe('AnimalDataService', () => {
       service.loadPositions('positions/whale-001.json'),
     );
     const positionRequest = http.expectOne((request) =>
-      request.url.startsWith('/data/positions/whale-001.json'));
+      request.url.includes('data/positions/whale-001.json'));
     positionRequest.flush([{
       timestamp: '2026-12-18T12:00:00Z',
       latitude: 30,
@@ -61,7 +61,7 @@ describe('AnimalDataService', () => {
   it('returns a typed not-found result for a 404', async () => {
     const promise = firstValueFrom(service.loadAnimals());
     const request = http.expectOne((request) =>
-      request.url.startsWith('/data/animals.json'));
+      request.url.includes('data/animals.json'));
     request.flush('missing', { status: 404, statusText: 'Not Found' });
 
     await expect(promise).resolves.toMatchObject({
@@ -73,13 +73,32 @@ describe('AnimalDataService', () => {
   it('returns a typed malformed result for malformed JSON', async () => {
     const promise = firstValueFrom(service.loadAnimals());
     const request = http.expectOne((request) =>
-      request.url.startsWith('/data/animals.json'));
+      request.url.includes('data/animals.json'));
     request.flush('{not-json', { status: 200, statusText: 'OK' });
 
     const result = await promise;
     expect(result.ok).toBe(false);
     if (!result.ok) {
       expect(result.error.kind).toBe('malformed');
+    }
+  });
+
+  it('resolves data URLs against the document base and adds a cache-busting parameter', () => {
+    const base = document.createElement('base');
+    base.href = '/animal-tracker/';
+    document.head.append(base);
+
+    try {
+      service.loadAnimals().subscribe();
+      const request = http.expectOne((request) =>
+        request.url.includes('data/animals.json'));
+
+      const url = new URL(request.request.url);
+      expect(url.pathname).toBe('/animal-tracker/data/animals.json');
+      expect(url.searchParams.has('_')).toBe(true);
+      request.flush([]);
+    } finally {
+      base.remove();
     }
   });
 });

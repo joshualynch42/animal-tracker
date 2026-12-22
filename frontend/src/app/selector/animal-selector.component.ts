@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { Animal, AnimalVisibilityChange, TrackingMode } from '../models/tracking';
 import { AnimalFilterComponent } from './animal-filter.component';
+import { resolveImagePath } from '../utils/data-paths';
 import { TrackingModeToggleComponent } from './tracking-mode-toggle.component';
 
 @Component({
@@ -183,8 +184,5 @@ export class AnimalSelectorComponent {
       ? 'No animals have live data in the last 2 months'
       : 'No historical animals to show',
   );
-
-  resolveImageUrl(imageUrl: string): string {
-    return imageUrl.startsWith('/') ? imageUrl : `/data/${imageUrl}`;
-  }
+  protected readonly resolveImageUrl = resolveImagePath;
 }
