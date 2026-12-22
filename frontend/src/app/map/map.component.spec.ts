@@ -32,6 +32,7 @@ const mapMock = vi.hoisted(() => {
       x: longitude,
       y: latitude,
     }));
+    readonly getCenter = vi.fn(() => ({ lng: 180, lat: 30 }));
     readonly getCanvasContainer = vi.fn(() => this.canvasContainer);
 
     constructor() {
@@ -123,6 +124,21 @@ describe('MapComponent', () => {
     expect(nodeTitles).toHaveLength(3);
     expect(nodeTitles.every((title) => title && title !== 'Unknown')).toBe(true);
     expect(getTrailSegments(mapMock.maps[0].canvasContainer)).toHaveLength(2);
+  });
+
+  it('hides trail points on the far side of the globe', () => {
+    const positions: readonly Position[] = [
+      { timestamp: '2026-12-18T10:00:00Z', latitude: -30, longitude: 0 },
+      { timestamp: '2026-12-18T11:00:00Z', latitude: 30, longitude: 170 },
+    ];
+
+    fixture.componentRef.setInput('positions', positions);
+    fixture.componentRef.setInput('latestPosition', positions[1]);
+    fixture.detectChanges();
+
+    const container = mapMock.maps[0].canvasContainer;
+    expect(container.querySelectorAll('.trail-node')).toHaveLength(1);
+    expect(getTrailSegments(container)).toHaveLength(0);
   });
 
   it('focuses only when positions for a newly selected animal arrive', () => {

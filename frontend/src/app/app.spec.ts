@@ -13,7 +13,9 @@ describe('App', () => {
         useValue: {
           animals: signal([]),
           visibleAnimals: signal([]),
+          modeAnimals: signal([]),
           sortedAnimals: signal([]),
+          trackingMode: signal('live'),
           hiddenAnimalIds: signal([]),
           selectedAnimalId: signal(null),
           positions: signal([]),

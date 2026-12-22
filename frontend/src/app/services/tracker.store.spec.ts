@@ -78,7 +78,7 @@ describe('TrackerStore', () => {
   it('retains the selected animal and last good data across refresh failures', async () => {
     const store = TestBed.inject(TrackerStore);
     await store.refresh();
-    await store.selectAnimal('turtle-001');
+    await store.selectAnimal('whale-001');
 
     const previousRefreshed = store.lastRefreshed();
     dataService.loadPositions.mockReturnValue(of({
@@ -87,7 +87,7 @@ describe('TrackerStore', () => {
     }));
     await store.refresh();
 
-    expect(store.selectedAnimalId()).toBe('turtle-001');
+    expect(store.selectedAnimalId()).toBe('whale-001');
     expect(store.positions()).toEqual(whalePositions);
     expect(store.lastRefreshed()).toBe(previousRefreshed);
     expect(store.isOffline()).toBe(true);
@@ -133,10 +133,39 @@ describe('TrackerStore', () => {
     await store.refresh();
 
     store.setAnimalVisible('whale-001', false);
+    expect(store.visibleAnimals().map((animal) => animal.id)).toEqual(['whale-001']);
+
+    store.setTrackingMode('historical');
     expect(store.visibleAnimals().map((animal) => animal.id)).toEqual(['turtle-001']);
     expect(store.selectedAnimalId()).toBe('turtle-001');
 
     store.setAnimalVisible('turtle-001', false);
     expect(store.visibleAnimals().map((animal) => animal.id)).toEqual(['turtle-001']);
+  });
+
+  it('shows only live animals in live mode and only historical ones after switching', async () => {
+    const store = TestBed.inject(TrackerStore);
+    await store.refresh();
+
+    expect(store.trackingMode()).toBe('live');
+    expect(store.modeAnimals().map((animal) => animal.id)).toEqual(['whale-001']);
+
+    store.setTrackingMode('historical');
+
+    expect(store.modeAnimals().map((animal) => animal.id)).toEqual(['turtle-001']);
+    expect(store.selectedAnimalId()).toBe('turtle-001');
+  });
+
+  it('keeps hidden state per animal across mode switches', async () => {
+    animals = [turtle, whale, { ...turtle, id: 'turtle-002', name: 'Other' }];
+    const store = TestBed.inject(TrackerStore);
+    await store.refresh();
+
+    store.setTrackingMode('historical');
+    store.setAnimalVisible('turtle-001', false);
+    store.setTrackingMode('live');
+    store.setTrackingMode('historical');
+
+    expect(store.visibleAnimals().map((animal) => animal.id)).toEqual(['turtle-002']);
   });
 });

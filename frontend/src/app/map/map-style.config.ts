@@ -1,46 +1,17 @@
 import type { StyleSpecification } from 'maplibre-gl';
 
-const graticuleFeatures = [
-  ...[-120, -90, -60, -30, 0, 30, 60, 90, 120, 150].map((longitude) => ({
-    type: 'Feature' as const,
-    properties: {},
-    geometry: {
-      type: 'LineString' as const,
-      coordinates: [
-        [longitude, -75],
-        [longitude, 75],
-      ],
-    },
-  })),
-  ...[-60, -30, 0, 30, 60].map((latitude) => ({
-    type: 'Feature' as const,
-    properties: {},
-    geometry: {
-      type: 'LineString' as const,
-      coordinates: [
-        [-180, latitude],
-        [180, latitude],
-      ],
-    },
-  })),
-];
-
 export const MAP_STYLE: StyleSpecification = {
   version: 8,
+  projection: { type: 'globe' },
   sources: {
-    ocean: {
+    basemap: {
       type: 'raster',
-      tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+      tiles: [
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
+      ],
       tileSize: 256,
       attribution:
-        '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-    },
-    graticule: {
-      type: 'geojson',
-      data: {
-        type: 'FeatureCollection',
-        features: graticuleFeatures,
-      },
+        'Tiles &copy; <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, USGS, NOAA',
     },
   },
   layers: [
@@ -52,24 +23,14 @@ export const MAP_STYLE: StyleSpecification = {
       },
     },
     {
-      id: 'map-graticule',
-      type: 'line',
-      source: 'graticule',
-      paint: {
-        'line-color': '#23405a',
-        'line-width': 0.6,
-        'line-opacity': 0.55,
-      },
-    },
-    {
-      id: 'ocean',
+      id: 'basemap',
       type: 'raster',
-      source: 'ocean',
+      source: 'basemap',
       paint: {
-        'raster-saturation': -0.55,
-        'raster-contrast': -0.15,
-        'raster-brightness-min': 0.04,
-        'raster-brightness-max': 0.22,
+        'raster-saturation': -0.6,
+        'raster-contrast': 0.25,
+        'raster-brightness-min': 0,
+        'raster-brightness-max': 0.32,
       },
     },
   ],

@@ -35,6 +35,7 @@ describe('AnimalInfoPanelComponent', () => {
     expect(element.textContent).not.toContain('Distance travelled');
     expect(element.textContent).not.toContain('Fun fact');
     expect(element.querySelector('img')).toBeNull();
+    expect(element.querySelector('.info-panel__fallback')).not.toBeNull();
   });
 
   it('shows image, distance, facts and image credit when available', () => {

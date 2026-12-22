@@ -25,69 +25,10 @@ def load_positions(path: str | Path) -> list[Position]:
         raise HistoryError(f"Invalid position record: {exc}") from exc
 
 
-def merge_positions(
-    existing: list[Position],
-    incoming: list[Position],
-    *,
-    max_points: int | None = None,
-) -> list[Position]:
-    merged: dict[tuple[str, float, float], Position] = {}
-    for position in [*existing, *incoming]:
-        key = (
-            position.timestamp.isoformat(),
-            position.latitude,
-            position.longitude,
-        )
-        merged[key] = position
-
-    positions = sorted(merged.values(), key=lambda position: position.timestamp)
-    if max_points is not None:
-        if max_points < 1:
-            raise ValueError("max_points must be at least 1")
-        if len(positions) > max_points:
-            positions = downsample_old_positions(positions, max_points)
-    return positions
-
-
-def downsample_old_positions(
-    positions: list[Position],
-    max_points: int,
-) -> list[Position]:
-    if len(positions) <= max_points:
-        return list(positions)
-    if max_points == 1:
-        return [positions[-1]]
-
-    newest_count = max(1, max_points // 2)
-    keep_newest = positions[-newest_count:]
-    oldest = positions[:-newest_count]
-    oldest_slots = max_points - newest_count
-    if oldest_slots == 0:
-        return keep_newest
-
-    stride = max(1, len(oldest) / oldest_slots)
-    sampled_oldest = [
-        oldest[min(int(index * stride), len(oldest) - 1)] for index in range(oldest_slots)
-    ]
-    combined = [*sampled_oldest, *keep_newest]
-
-    deduplicated: dict[tuple[str, float, float], Position] = {}
-    for position in combined:
-        key = (
-            position.timestamp.isoformat(),
-            position.latitude,
-            position.longitude,
-        )
-        deduplicated[key] = position
-    return sorted(deduplicated.values(), key=lambda position: position.timestamp)[:max_points]
-
-
 def write_positions_atomic(
     path: str | Path,
     positions: list[Position],
 ) -> None:
-    history_path = Path(path)
-    history_path.parent.mkdir(parents=True, exist_ok=True)
     payload = [
         {
             "timestamp": position.timestamp.isoformat().replace("+00:00", "Z"),
@@ -96,14 +37,20 @@ def write_positions_atomic(
         }
         for position in positions
     ]
+    write_json_atomic(path, payload)
+
+
+def write_json_atomic(path: str | Path, payload: object) -> None:
+    target = Path(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
 
     temporary_path: Path | None = None
     try:
         with tempfile.NamedTemporaryFile(
             mode="w",
             encoding="utf-8",
-            dir=history_path.parent,
-            prefix=f".{history_path.name}.",
+            dir=target.parent,
+            prefix=f".{target.name}.",
             suffix=".tmp",
             delete=False,
         ) as temporary_file:
@@ -112,7 +59,8 @@ def write_positions_atomic(
             temporary_file.write("\n")
             temporary_file.flush()
             os.fsync(temporary_file.fileno())
-        os.replace(temporary_path, history_path)
+        os.chmod(temporary_path, 0o644)
+        os.replace(temporary_path, target)
     finally:
         if temporary_path is not None and temporary_path.exists():
             temporary_path.unlink()

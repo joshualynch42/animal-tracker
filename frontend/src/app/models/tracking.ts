@@ -1,5 +1,7 @@
 export type TrackingStatus = 'recent' | 'stale' | 'historical';
 
+export type TrackingMode = 'live' | 'historical';
+
 export interface Animal {
   readonly id: string;
   readonly name: string;

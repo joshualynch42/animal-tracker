@@ -1,5 +1,5 @@
 import { Component, computed, inject } from '@angular/core';
-import { AnimalVisibilityChange } from './models/tracking';
+import { AnimalVisibilityChange, TrackingMode } from './models/tracking';
 import { AnimalInfoPanelComponent } from './information/animal-info-panel.component';
 import { MapComponent } from './map/map.component';
 import { AnimalSelectorComponent } from './selector/animal-selector.component';
@@ -40,6 +40,11 @@ export class App {
   setAnimalVisible(change: AnimalVisibilityChange): void {
     this.autoCycle.notifyInteraction();
     this.store.setAnimalVisible(change.animalId, change.visible);
+  }
+
+  setTrackingMode(mode: TrackingMode): void {
+    this.autoCycle.notifyInteraction();
+    this.store.setTrackingMode(mode);
   }
 
   toggleAutoCycle(): void {

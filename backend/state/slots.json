@@ -1,0 +1,236 @@
+[
+  {
+    "slot_id": "anser-1903018561",
+    "study_id": "1903018561",
+    "individual_id": "1907682940",
+    "local_identifier": "JM",
+    "species": "Anser",
+    "last_seen_ts": "2026-12-21T14:06:25Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "anser-caerulescens-1442516400",
+    "study_id": "1442516400",
+    "individual_id": "4894864693",
+    "local_identifier": "R4",
+    "species": "Anser caerulescens",
+    "last_seen_ts": "2026-12-21T20:20:41Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "buteo-jamaicensis-1605024900",
+    "study_id": "1605024900",
+    "individual_id": "8375395819",
+    "local_identifier": "26FPBJ012",
+    "species": "Buteo jamaicensis",
+    "last_seen_ts": "2026-12-21T19:06:09Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "cathartes-aura-481458",
+    "study_id": "481458",
+    "individual_id": "603004042",
+    "local_identifier": "Superior",
+    "species": "Cathartes aura",
+    "last_seen_ts": "2026-12-20T23:00:00Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "chelonoidis-2928116",
+    "study_id": "2928116",
+    "individual_id": "8818419632",
+    "local_identifier": "Iris_13041",
+    "species": "Chelonoidis",
+    "last_seen_ts": "2026-12-21T22:59:00Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "chen-caerulescens-1509697502",
+    "study_id": "1509697502",
+    "individual_id": "1905635408",
+    "local_identifier": "GSGO - JA",
+    "species": "Chen caerulescens",
+    "last_seen_ts": "2026-12-21T18:29:14Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "chroicocephalus-genei-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "3814908733",
+    "local_identifier": "CHRGEN_2024_[FRP-FS117887]",
+    "species": "Chroicocephalus genei",
+    "last_seen_ts": "2026-10-25T12:20:57Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "chroicocephalus-ridibundus-278258431",
+    "study_id": "278258431",
+    "individual_id": "6375619730",
+    "local_identifier": "FA64314",
+    "species": "Chroicocephalus ridibundus",
+    "last_seen_ts": "2026-12-21T11:43:21Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "ciconia-ciconia-212096177",
+    "study_id": "212096177",
+    "individual_id": "219402564",
+    "local_identifier": "Pius / DER AU599 (eobs 3024)",
+    "species": "Ciconia ciconia",
+    "last_seen_ts": "2026-12-21T18:01:24Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "ciconia-ciconia-21231406",
+    "study_id": "21231406",
+    "individual_id": "24563363",
+    "local_identifier": "Louis / DER AU050 (eobs 3264)",
+    "species": "Ciconia ciconia",
+    "last_seen_ts": "2026-12-21T18:00:29Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "ciconia-ciconia-24442409",
+    "study_id": "24442409",
+    "individual_id": "6546999746",
+    "local_identifier": "Alex 10195 ACW90",
+    "species": "Ciconia ciconia",
+    "last_seen_ts": "2026-12-05T13:44:00Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "ciconia-ciconia-76367850",
+    "study_id": "76367850",
+    "individual_id": "860436608",
+    "local_identifier": "Zeus / DER AT091 (OT 180041)",
+    "species": "Ciconia ciconia",
+    "last_seen_ts": "2026-12-21T14:12:05Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "coragyps-atratus-481458",
+    "study_id": "481458",
+    "individual_id": "9347806515",
+    "local_identifier": "Shadow",
+    "species": "Coragyps atratus",
+    "last_seen_ts": "2026-12-21T19:31:22Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "corvus-corone-1266784970",
+    "study_id": "1266784970",
+    "individual_id": "5572365600",
+    "local_identifier": "R194 [FRP_EC116704]",
+    "species": "Corvus corone",
+    "last_seen_ts": "2026-12-21T15:25:46Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "gelochelidon-nilotica-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "2863531491",
+    "local_identifier": "GELNIL_2023_[FRP-GE13337]",
+    "species": "Gelochelidon nilotica",
+    "last_seen_ts": "2026-12-21T16:00:48Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "haliaeetus-leucocephalus-430263960",
+    "study_id": "430263960",
+    "individual_id": "4411017280",
+    "local_identifier": "BAEA24-70",
+    "species": "Haliaeetus leucocephalus",
+    "last_seen_ts": "2026-12-21T14:27:43Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "ichthyaetus-melanocephalus-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "4237938133",
+    "local_identifier": "ICHMEL_2024_[FRP-FS103793]",
+    "species": "Ichthyaetus melanocephalus",
+    "last_seen_ts": "2026-12-21T18:42:10Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "larus-argentatus-1258895879",
+    "study_id": "1258895879",
+    "individual_id": "1260559452",
+    "local_identifier": "6210304",
+    "species": "Larus argentatus",
+    "last_seen_ts": "2026-12-20T16:05:36Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "larus-fuscus-1258895879",
+    "study_id": "1258895879",
+    "individual_id": "1774067837",
+    "local_identifier": "5559467",
+    "species": "Larus fuscus",
+    "last_seen_ts": "2026-12-21T18:20:05Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "milvus-milvus-501903109",
+    "study_id": "501903109",
+    "individual_id": "892981557",
+    "local_identifier": "Saskia 191771 (JC63339)",
+    "species": "Milvus milvus",
+    "last_seen_ts": "2026-12-21T13:33:40Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "numenius-americanus-42451582",
+    "study_id": "42451582",
+    "individual_id": "890856908",
+    "local_identifier": "KM - Jupiter - OCTC",
+    "species": "Numenius americanus",
+    "last_seen_ts": "2026-12-21T20:35:01Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "odocoileus-virginianus-1605024900",
+    "study_id": "1605024900",
+    "individual_id": "8391081609",
+    "local_identifier": "26FPOV003",
+    "species": "Odocoileus virginianus",
+    "last_seen_ts": "2026-12-21T02:05:00Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "phoenicopterus-roseus-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "4517933488",
+    "local_identifier": "PHOROS_2024_LJSZ_[FRP-XC435]",
+    "species": "Phoenicopterus roseus",
+    "last_seen_ts": "2026-12-21T18:47:06Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "platalea-leucorodia-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "2183755063",
+    "local_identifier": "PLALEU_2022_A23B_[FRP-CF53372]",
+    "species": "Platalea leucorodia",
+    "last_seen_ts": "2026-12-21T12:54:29Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "plegadis-falcinellus-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "2868432620",
+    "local_identifier": "PLEFAL_2023_[FRP-H000225]",
+    "species": "Plegadis falcinellus",
+    "last_seen_ts": "2026-12-21T15:37:29Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  },
+  {
+    "slot_id": "recurvirostra-avosetta-1552820885",
+    "study_id": "1552820885",
+    "individual_id": "3917507716",
+    "local_identifier": "RECAVO_2024_[FRP-FS103779]",
+    "species": "Recurvirostra avosetta",
+    "last_seen_ts": "2026-11-22T22:51:27Z",
+    "last_checked": "2026-12-22T00:00:35.214574Z"
+  }
+]

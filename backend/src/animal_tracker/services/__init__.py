@@ -3,7 +3,6 @@
 from animal_tracker.services.history import (
     HistoryError,
     load_positions,
-    merge_positions,
     write_positions_atomic,
 )
 from animal_tracker.services.tracking import (
@@ -18,6 +17,5 @@ __all__ = [
     "compute_status",
     "haversine_km",
     "load_positions",
-    "merge_positions",
     "write_positions_atomic",
 ]

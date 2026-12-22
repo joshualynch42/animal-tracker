@@ -54,11 +54,13 @@
     />
     <app-animal-selector
       [animals]="store.visibleAnimals()"
-      [allAnimals]="store.sortedAnimals()"
+      [modeAnimals]="store.modeAnimals()"
+      [trackingMode]="store.trackingMode()"
       [hiddenAnimalIds]="store.hiddenAnimalIds()"
       [selectedAnimalId]="store.selectedAnimalId()"
       (selected)="selectAnimal($event)"
       (visibilityChanged)="setAnimalVisible($event)"
+      (modeChanged)="setTrackingMode($event)"
     />
   </footer>
 </main>

@@ -16,6 +16,10 @@ import { formatTimestamp } from '../utils/format-timestamp';
             [src]="resolveImageUrl(animal.image_url)"
             [alt]="animal.name"
           />
+        } @else {
+          <span class="info-panel__fallback" aria-hidden="true">
+            <i class="pi pi-map-marker"></i>
+          </span>
         }
 
         <div class="info-panel__identity">
@@ -81,12 +85,23 @@ import { formatTimestamp } from '../utils/format-timestamp';
       background: rgba(13, 27, 42, 0.96);
     }
 
-    .info-panel__photo {
+    .info-panel__photo,
+    .info-panel__fallback {
       width: 7.5rem;
       height: 6.5rem;
-      object-fit: cover;
       border-radius: 0.5rem;
       background: var(--color-surface-raised);
+    }
+
+    .info-panel__photo {
+      object-fit: cover;
+    }
+
+    .info-panel__fallback {
+      display: grid;
+      place-items: center;
+      color: var(--color-accent);
+      font-size: 2rem;
     }
 
     .info-panel__identity {
@@ -160,7 +175,8 @@ import { formatTimestamp } from '../utils/format-timestamp';
         grid-template-columns: 6.5rem minmax(10rem, 1fr);
       }
 
-      .info-panel__photo {
+      .info-panel__photo,
+      .info-panel__fallback {
         width: 6.5rem;
         height: 6.5rem;
       }

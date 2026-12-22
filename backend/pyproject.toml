@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
     "httpx>=0.28.1",
+    "pillow>=12.3.0",
     "pydantic>=2.12.0",
 ]
 
@@ -13,9 +14,6 @@ dev = [
     "pytest-httpx>=0.35.0",
     "ruff>=0.17.2",
 ]
-
-[project.scripts]
-animal-tracker = "animal_tracker.main:cli"
 
 [build-system]
 requires = ["hatchling"]

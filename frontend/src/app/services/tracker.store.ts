@@ -1,7 +1,8 @@
 import { Injectable, DestroyRef, computed, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 import { environment } from '../../environments/environment';
-import { Animal, Position } from '../models/tracking';
+import { Animal, Position, TrackingMode } from '../models/tracking';
+import { animalsInMode } from '../utils/tracking-mode';
 import { AnimalDataService } from './animal-data.service';
 
 const HIDDEN_ANIMALS_STORAGE_KEY = 'animal-tracker:hidden-animal-ids';
@@ -10,19 +11,24 @@ const HIDDEN_ANIMALS_STORAGE_KEY = 'animal-tracker:hidden-animal-ids';
 export class TrackerStore {
   readonly animals = signal<readonly Animal[]>([]);
   readonly hiddenAnimalIds = signal<readonly string[]>(this.loadHiddenAnimalIds());
+  readonly trackingMode = signal<TrackingMode>('live');
   readonly selectedAnimalId = signal<string | null>(null);
   readonly positions = signal<readonly Position[]>([]);
   readonly lastRefreshed = signal<Date | null>(null);
   readonly isOffline = signal(false);
   readonly error = signal<string | null>(null);
   readonly sortedAnimals = computed(() => sortByLatestUpdate(this.animals()));
+  readonly modeAnimals = computed(() =>
+    animalsInMode(this.sortedAnimals(), this.trackingMode(), this.referenceTime()),
+  );
   readonly visibleAnimals = computed(() => {
     const hidden = new Set(this.hiddenAnimalIds());
-    return sortByLatestUpdate(this.animals().filter((animal) => !hidden.has(animal.id)));
+    return this.modeAnimals().filter((animal) => !hidden.has(animal.id));
   });
 
   private readonly dataService = inject(AnimalDataService);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly referenceTime = signal(new Date());
   private refreshTimer: ReturnType<typeof setInterval> | undefined;
 
   constructor() {
@@ -32,6 +38,7 @@ export class TrackerStore {
   }
 
   async refresh(): Promise<void> {
+    this.referenceTime.set(new Date());
     const animalsResult = await firstValueFrom(this.dataService.loadAnimals());
     if (!animalsResult.ok) {
       this.isOffline.set(true);
@@ -102,7 +109,7 @@ export class TrackerStore {
       hidden.add(animalId);
     }
 
-    const remaining = this.animals().filter((animal) => !hidden.has(animal.id));
+    const remaining = this.modeAnimals().filter((animal) => !hidden.has(animal.id));
     if (remaining.length === 0) {
       return;
     }
@@ -111,9 +118,31 @@ export class TrackerStore {
     localStorage.setItem(HIDDEN_ANIMALS_STORAGE_KEY, JSON.stringify([...hidden]));
 
     const selectedId = this.selectedAnimalId();
-    if (!remaining.some((animal) => animal.id === selectedId)) {
-      void this.selectAnimal(sortByLatestUpdate(remaining)[0].id);
+    if (!this.visibleAnimals().some((animal) => animal.id === selectedId)) {
+      this.selectFirstVisible();
     }
+  }
+
+  setTrackingMode(mode: TrackingMode): void {
+    if (mode === this.trackingMode()) {
+      return;
+    }
+    this.trackingMode.set(mode);
+
+    const selectedId = this.selectedAnimalId();
+    if (!this.visibleAnimals().some((animal) => animal.id === selectedId)) {
+      this.selectFirstVisible();
+    }
+  }
+
+  private selectFirstVisible(): void {
+    const first = this.visibleAnimals()[0];
+    if (first) {
+      void this.selectAnimal(first.id);
+      return;
+    }
+    this.selectedAnimalId.set(null);
+    this.positions.set([]);
   }
 
   private resolveSelection(visibleAnimals: readonly Animal[]): string | null {
@@ -134,8 +163,7 @@ export class TrackerStore {
       return configuredId;
     }
 
-    const eligible = visibleAnimals.filter((animal) => animal.status !== 'historical');
-    return sortByLatestUpdate(eligible)[0]?.id ?? visibleAnimals[0].id;
+    return visibleAnimals[0].id;
   }
 
   private loadHiddenAnimalIds(): string[] {

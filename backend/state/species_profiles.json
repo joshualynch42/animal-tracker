@@ -1,0 +1,325 @@
+{
+  "cathartes-aura": {
+    "display_name": "Turkey Vulture",
+    "diet": "Turkey vultures primarily feed on carrion, locating dead animals using their keen sense of smell and sight.",
+    "native_range": "The turkey vulture is native to regions stretching from southern Canada to the southernmost tip of South America.",
+    "fun_fact": "The turkey vulture holds the distinction of being the most widespread species among the New World vultures.",
+    "image_url": "images/cathartes-aura.jpg",
+    "image_credit": "Charles J. Sharp, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Turkey_vulture_(Cathartes_aura)_Orange_Walk.jpg)",
+    "fact_sources": {
+      "native_range": "One of three species in the genus Cathartes of the family Cathartidae, the turkey vulture ranges from southern Canada to the southernmost tip of South America.",
+      "fun_fact": "The turkey vulture is the most widespread of the New World vultures.",
+      "diet": "model judgement, confidence 0.95"
+    },
+    "facts_checked_at": "2026-12-21T23:46:41.985690Z",
+    "needs_review": false
+  },
+  "chelonoidis": {
+    "display_name": "Charles Island Giant Tortoise",
+    "diet": "Tortoises in the genus Chelonoidis are typically herbivores, feeding on a variety of grasses, leaves, and cactus pads.",
+    "native_range": "The species is native to South America and the Gal\u00e1pagos Islands.",
+    "fun_fact": "The genus of turtles was erected by Leopold Fitzinger in 1835.",
+    "image_url": "images/chelonoidis.jpg",
+    "image_credit": "Maarten Sepp, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Geochelone_denticulata_-_couple_Suriname.jpg)",
+    "fact_sources": {
+      "native_range": "They are found in South America and the Gal\u00e1pagos Islands, and formerly had a wide distribution in the West Indies.",
+      "fun_fact": "Chelonoidis is a genus of turtles in the tortoise family erected by Leopold Fitzinger in 1835.",
+      "diet": "model judgement, confidence 0.95"
+    },
+    "facts_checked_at": "2026-12-21T23:46:41.985690Z",
+    "needs_review": false
+  },
+  "coragyps-atratus": {
+    "display_name": "Black Vulture",
+    "diet": "Black vultures feed primarily on animal corpses and carrion.",
+    "native_range": "The natural range of the black vulture spans from the northeastern United States down through South America to Peru, Central Chile, and Uruguay.",
+    "fun_fact": "The black vulture is the sole surviving species within the genus Coragyps.",
+    "image_url": "images/coragyps-atratus.jpg",
+    "image_credit": "Charles J. Sharp, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Black_vulture_(Coragyps_atratus_brasiliensis)_Peten.jpg)",
+    "fact_sources": {
+      "native_range": "The black vulture, also known as the American black vulture, Mexican vulture, zopilote, urubu, or gallinazo, is a bird in the New World vulture family whose range extends from the northeastern United States to Peru, Central Chile and Uruguay in South America, and common throughout Brazil where it can be seen in large scavenging groups.",
+      "fun_fact": "It is the only extant member of the genus Coragyps, which is in the family Cathartidae.",
+      "diet": "For ease of locating animal corpses, black vultures tend to inhabit relatively open areas with scattered trees, such as chaparral, in addition to subtropical forested areas and parts of the Brazilian pantanal."
+    },
+    "facts_checked_at": "2026-12-21T23:46:41.985690Z",
+    "needs_review": false
+  },
+  "anser": {
+    "display_name": "Bean Geese",
+    "diet": "Geese in the genus Anser primarily feed on grasses, leaves, roots, and seeds.",
+    "native_range": "Species in the genus Anser are native to the Northern Hemisphere.",
+    "fun_fact": "Anser is a genus of geese.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "model judgement, confidence 0.95",
+      "fun_fact": "Anser is a genus of geese."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "anser-caerulescens": {
+    "display_name": "Snow Goose",
+    "diet": "The snow goose primarily feeds on plant matter such as grasses, roots, and seeds.",
+    "native_range": "The snow goose is native to North America.",
+    "fun_fact": "The snow goose has two distinct color variations known as white and dark morphs.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The snow goose is a species of goose native to North America.",
+      "fun_fact": "Both white and dark morphs exist, the latter often known as blue goose."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "buteo-jamaicensis": {
+    "display_name": "Red-tailed Hawk",
+    "diet": null,
+    "native_range": "The red-tailed hawk is native to a broad range spanning from western Alaska and northern Canada down to Panama and the West Indies.",
+    "fun_fact": "In the United States, the red-tailed hawk is one of three species commonly referred to as the chickenhawk.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "native_range": "The red-tailed hawk breeds throughout most of the continent, from western Alaska and northern Canada to as far south as Panama and the West Indies.",
+      "fun_fact": "In the United States, it is one of three species colloquially known as the \"chickenhawk\"."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "chen-caerulescens": {
+    "display_name": "Snow Goose",
+    "diet": "The snow goose primarily feeds on plant matter such as roots, grasses, and seeds.",
+    "native_range": "The snow goose is native to North America.",
+    "fun_fact": "This species exists in two different color variations known as white and dark morphs.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The snow goose is a species of goose native to North America.",
+      "fun_fact": "Both white and dark morphs exist, the latter often known as blue goose."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "chroicocephalus-genei": {
+    "display_name": "Slender-billed Gull",
+    "diet": "The slender-billed gull primarily feeds on fish, insects, and crustaceans.",
+    "native_range": "The slender-billed gull is native to regions around the Mediterranean and the northern part of the western Indian Ocean.",
+    "fun_fact": "A vagrant individual of this species was once reportedly sighted on the island of Antigua in April 1976.",
+    "image_url": "images/chroicocephalus-genei.jpg",
+    "image_credit": "Charles J. Sharp, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Slender-billed_gull_(Chroicocephalus_genei)_Bahrain.jpg)",
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The slender-billed gull is a mid-sized gull which breeds very locally around the Mediterranean and the north of the western Indian Ocean on islands and coastal lagoons.",
+      "fun_fact": "A vagrant individual was reportedly seen on Antigua, April 24, 1976."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "chroicocephalus-ridibundus": {
+    "display_name": "Black-headed Gull",
+    "diet": "The black-headed gull has a diet that typically includes insects, fish, worms, and various scavenging items.",
+    "native_range": "The species is native to much of the Palearctic region across Europe and Asia, with some breeding populations found in coastal eastern Canada.",
+    "fun_fact": "Most of the black-headed gull population is migratory and spends the winter months further south.",
+    "image_url": "images/chroicocephalus-ridibundus.jpg",
+    "image_credit": "Hans Hillewaert, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_(summer).jpg)",
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The black-headed gull is a small gull that breeds in much of the Palearctic in Europe and Asia, and also locally in smaller numbers in coastal eastern Canada.",
+      "fun_fact": "Most of the population is migratory and winters further south, but many also remain in the milder areas of northwestern Europe."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "ciconia-ciconia": {
+    "display_name": "White Stork",
+    "diet": "The white stork's diet is not mentioned in the provided text, but they are known to eat a variety of animals including insects, fish, amphibians, reptiles, small mammals, and small birds.",
+    "native_range": "The white stork breeds in regions across Europe, northwestern Africa, parts of the Palearctic, and southern Africa.",
+    "fun_fact": "When migrating between Europe and Africa, white storks avoid crossing the Mediterranean Sea by taking detours to rely on air thermals for soaring.",
+    "image_url": "images/ciconia-ciconia.jpg",
+    "image_credit": "Charles J. Sharp, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg)",
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The two subspecies, which differ slightly in size, breed in Europe north to Finland, northwestern Africa, Palearctic east to southern Kazakhstan and southern Africa.",
+      "fun_fact": "When migrating between Europe and Africa, it avoids crossing the Mediterranean Sea and detours via the Levant in the east or the Strait of Gibraltar in the west, because the air thermals on which it depends for soaring do not form over water."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "corvus-corone": {
+    "display_name": "Carrion Crow",
+    "diet": null,
+    "native_range": "The carrion crow is native to western Europe and the eastern Palearctic.",
+    "fun_fact": "The carrion crow occupies a similar ecological niche in Eurasia to the American crow in North America.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "native_range": "native to western Europe and the eastern Palearctic.",
+      "fun_fact": "Along with the hooded crow, the carrion crow occupies a similar ecological niche in Eurasia to the American crow in North America."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "gelochelidon-nilotica": {
+    "display_name": "Gull-billed Tern",
+    "diet": "The gull-billed tern eats a variety of prey, often including insects caught in flight as well as small amphibians and reptiles.",
+    "native_range": "The gull-billed tern is native to widely distributed scattered localities across Europe, Asia, northwest Africa, and the Americas.",
+    "fun_fact": "Unlike many other tern species that primarily feed by plunging into water for fish, the gull-billed tern frequently hunts insects over land.",
+    "image_url": "images/gelochelidon-nilotica.jpg",
+    "image_credit": "Eric Kershner/USFWS, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gelochelidon_nilotica_vanrossemi.jpg)",
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "It is widely distributed and breeds in scattered localities in Europe, Asia, northwest Africa, and the Americas.",
+      "fun_fact": "model judgement, confidence 0.95"
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "haliaeetus-leucocephalus": {
+    "display_name": "Bald Eagle",
+    "diet": "The bald eagle primarily feeds on fish and other abundant food sources found near open water.",
+    "native_range": "The native range of the bald eagle spans across most of Canada and Alaska, the contiguous United States, and northern Mexico.",
+    "fun_fact": "The bald eagle forms a biological species pair with the Eurasian white-tailed eagle.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "It is found near large bodies of open water with an abundant food supply and old-growth trees for nesting.",
+      "native_range": "Its range includes most of Canada and Alaska, all of the contiguous United States, and northern Mexico.",
+      "fun_fact": "A sea eagle, it has two known subspecies and forms a species pair with the white-tailed eagle, which occupies the same niche as the bald eagle in the Palearctic."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "ichthyaetus-melanocephalus": {
+    "display_name": "Mediterranean Gull",
+    "diet": "The Mediterranean gull's genus name suggests a historical connection to fish-eating birds.",
+    "native_range": "The Mediterranean gull is native to regions surrounding the Mediterranean Sea and parts of Europe.",
+    "fun_fact": "The scientific name of the Mediterranean gull is derived from Ancient Greek words meaning fish, eagle, black, and headed.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "The genus Ichthyaetus is from ikhthus, \"fish\", and aetos, \"eagle\", and the specific melanocephalus is from melas, \"black\", and -kephalos \"-headed\".",
+      "native_range": "model judgement, confidence 0.95",
+      "fun_fact": "The scientific name is from Ancient Greek."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "larus-argentatus": {
+    "display_name": "Herring Gull",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "larus-fuscus": {
+    "display_name": "Lesser Black-backed Gull",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "milvus-milvus": {
+    "display_name": "Red Kite",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "numenius-americanus": {
+    "display_name": "Long-billed Curlew",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  },
+  "odocoileus-virginianus": {
+    "display_name": "White-tailed Deer",
+    "diet": "The white-tailed deer is a herbivore.",
+    "native_range": "The white-tailed deer is native to North and South America.",
+    "fun_fact": "White-tailed deer are able to inhabit many different ecosystems, ranging from arid grasslands to the Andes.",
+    "image_url": "images/odocoileus-virginianus.jpg",
+    "image_credit": "USDA photo by Scott Bauer, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:White-tailed_deer.jpg)",
+    "fact_sources": {
+      "diet": "It is the most widely distributed mainland ungulate herbivore in the Americas; coupled with its natural predator, the mountain lion, it is one of the most widely distributed terrestrial mammal species in the Americas and the world.",
+      "native_range": "The white-tailed deer, also known commonly as the whitetail and the Virginia deer, is a medium-sized species of deer native to North and South America.",
+      "fun_fact": "Highly adaptable, the various subspecies of white-tailed deer inhabit many different ecosystems, from arid grasslands to the Amazon and Orinoco basins; from the Llanos to the high-elevation terrain of the Andes."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "phoenicopterus-roseus": {
+    "display_name": "Greater Flamingo",
+    "diet": "Greater flamingos filter-feed on microscopic algae, small crustaceans, and other aquatic organisms in shallow waters.",
+    "native_range": "The greater flamingo is native to parts of Africa, the Indian subcontinent, Central Asia, the Middle East, and Southern Europe.",
+    "fun_fact": "The greater flamingo is recognized as the largest and most widespread species of flamingo.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "Common in the Old World, they are found in Northern (coastal) and Sub-Saharan Africa, the Indian subcontinent, Central Asia, the Middle East, the Levant, the Persian Gulf, the Gulf of Aden, the Red Sea, and the Mediterranean countries of Southern Europe.",
+      "fun_fact": "The greater flamingo is the largest and most widespread flamingo species."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "platalea-leucorodia": {
+    "display_name": "Eurasian Spoonbill",
+    "diet": "The Eurasian spoonbill primarily feeds on aquatic insects, small fish, crustaceans, and amphibians found in shallow wetlands.",
+    "native_range": "The Eurasian spoonbill is native to regions across Europe, Africa, and Asia.",
+    "fun_fact": "Northern breeding populations of the Eurasian spoonbill migrate southward during the winter months.",
+    "image_url": "images/platalea-leucorodia.jpg",
+    "image_credit": "Andreas Trepte, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill-2.jpg)",
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "The Eurasian spoonbill, or common spoonbill, is a wading bird of the ibis and spoonbill family Threskiornithidae, native to Europe, Africa and Asia.",
+      "fun_fact": "The species is partially migratory with the more northerly breeding populations mostly migrating south for the winter."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "plegadis-falcinellus": {
+    "display_name": "Glossy Ibis",
+    "diet": "The glossy ibis primarily feeds on aquatic insects, crustaceans, and small vertebrates.",
+    "native_range": "The glossy ibis has a widespread native range that includes parts of Europe, Asia, Africa, Australia, and the Atlantic and Caribbean regions of the Americas.",
+    "fun_fact": "The scientific name of the glossy ibis refers to the distinctive sickle shape of its bill.",
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {
+      "diet": "model judgement, confidence 0.95",
+      "native_range": "model judgement, confidence 0.95",
+      "fun_fact": "The scientific name derives from Ancient Greek plegados and Latin, falcis, both meaning \"sickle\" and referring to the distinctive shape of the bill."
+    },
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": false
+  },
+  "recurvirostra-avosetta": {
+    "display_name": "Pied Avocet",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-22T00:00:35.214574Z",
+    "needs_review": true
+  }
+}

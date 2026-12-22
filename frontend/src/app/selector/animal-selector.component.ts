@@ -1,20 +1,30 @@
-import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
-import { Animal, AnimalVisibilityChange } from '../models/tracking';
+import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { Animal, AnimalVisibilityChange, TrackingMode } from '../models/tracking';
 import { AnimalFilterComponent } from './animal-filter.component';
+import { TrackingModeToggleComponent } from './tracking-mode-toggle.component';
 
 @Component({
   selector: 'app-animal-selector',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [AnimalFilterComponent],
+  imports: [AnimalFilterComponent, TrackingModeToggleComponent],
   template: `
     <nav class="selector" aria-label="Choose an animal">
-      <app-animal-filter
-        [animals]="allAnimals()"
-        [hiddenAnimalIds]="hiddenAnimalIds()"
-        (visibilityChanged)="visibilityChanged.emit($event)"
-      />
+      <div class="selector__controls">
+        <app-tracking-mode-toggle
+          [mode]="trackingMode()"
+          (modeChanged)="modeChanged.emit($event)"
+        />
+        <app-animal-filter
+          [animals]="modeAnimals()"
+          [hiddenAnimalIds]="hiddenAnimalIds()"
+          (visibilityChanged)="visibilityChanged.emit($event)"
+        />
+      </div>
 
       <div class="selector__list">
+        @if (animals().length === 0) {
+          <p class="selector__empty" role="status">{{ emptyMessage() }}</p>
+        }
         @for (animal of animals(); track animal.id) {
           <button
             type="button"
@@ -49,11 +59,25 @@ import { AnimalFilterComponent } from './animal-filter.component';
     .selector {
       display: grid;
       flex: 1;
-      grid-template-columns: 6.5rem minmax(0, 1fr);
+      grid-template-columns: auto minmax(0, 1fr);
       align-items: stretch;
       min-width: 0;
       border-top: 1px solid var(--color-border);
       background: var(--color-ocean-deep);
+    }
+
+    .selector__controls {
+      display: grid;
+      grid-template-columns: 5.5rem 6.5rem;
+    }
+
+    .selector__empty {
+      display: grid;
+      place-items: center;
+      padding: 0 1rem;
+      color: var(--color-text-muted);
+      font-size: 0.8125rem;
+      text-align: center;
     }
 
     button {
@@ -127,8 +151,8 @@ import { AnimalFilterComponent } from './animal-filter.component';
     }
 
     @media (max-width: 850px) {
-      .selector {
-        grid-template-columns: 5.25rem minmax(0, 1fr);
+      .selector__controls {
+        grid-template-columns: 4.75rem 5.25rem;
       }
 
       .selector__card {
@@ -146,11 +170,19 @@ import { AnimalFilterComponent } from './animal-filter.component';
 })
 export class AnimalSelectorComponent {
   readonly animals = input<readonly Animal[]>([]);
-  readonly allAnimals = input<readonly Animal[]>([]);
+  readonly modeAnimals = input<readonly Animal[]>([]);
+  readonly trackingMode = input<TrackingMode>('live');
   readonly hiddenAnimalIds = input<readonly string[]>([]);
   readonly selectedAnimalId = input<string | null>(null);
   readonly selected = output<string>();
   readonly visibilityChanged = output<AnimalVisibilityChange>();
+  readonly modeChanged = output<TrackingMode>();
+
+  protected readonly emptyMessage = computed(() =>
+    this.trackingMode() === 'live'
+      ? 'No animals have live data in the last 2 months'
+      : 'No historical animals to show',
+  );
 
   resolveImageUrl(imageUrl: string): string {
     return imageUrl.startsWith('/') ? imageUrl : `/data/${imageUrl}`;

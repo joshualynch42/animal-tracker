@@ -27,6 +27,7 @@ interface ScreenPoint {
 }
 
 const SVG_NAMESPACE = 'http://www.w3.org/2000/svg';
+const IS_GLOBE = MAP_STYLE.projection?.type === 'globe';
 
 @Component({
   selector: 'app-map',
@@ -190,21 +191,26 @@ export class MapComponent implements AfterViewInit {
       return;
     }
 
-    const points = this.trailPoints.map((point) => ({
+    const center = map.getCenter();
+    const count = this.trailPoints.length;
+    const points = this.trailPoints.map((point, index) => ({
       screen: map.project(point.coordinate),
       timestamp: point.timestamp,
+      color: trailColorAt(trailProgress(index, count)),
+      visible: !IS_GLOBE || isOnNearHemisphere(point.coordinate, [center.lng, center.lat]),
     }));
-    const count = points.length;
-    const segments = points.slice(1).map((to, index) =>
-      createTrailSegment(
-        points[index].screen,
-        to.screen,
-        trailColorAt(trailProgress(index + 1, count)),
-      ),
-    );
-    const nodes = points.map((point, index) =>
-      createTrailNode(point.screen, point.timestamp, trailColorAt(trailProgress(index, count))),
-    );
+    const segments = points.slice(1).flatMap((to, index) => {
+      const from = points[index];
+      if (!from.visible || !to.visible) {
+        return [];
+      }
+      return [
+        createTrailSegment(from.screen, to.screen, trailColorAt(trailProgress(index + 1, count))),
+      ];
+    });
+    const nodes = points
+      .filter((point) => point.visible)
+      .map((point) => createTrailNode(point.screen, point.timestamp, point.color));
     overlay.replaceChildren(...segments, ...nodes);
   }
 
@@ -374,6 +380,24 @@ function downsamplePositions(
   return Array.from({ length: maximumCount }, (_, index) =>
     positions[Math.round(index * step)],
   );
+}
+
+function isOnNearHemisphere(
+  [longitude, latitude]: Coordinate,
+  [centerLongitude, centerLatitude]: Coordinate,
+): boolean {
+  const latitudeRad = toRadians(latitude);
+  const centerLatitudeRad = toRadians(centerLatitude);
+  const cosAngle =
+    Math.sin(latitudeRad) * Math.sin(centerLatitudeRad) +
+    Math.cos(latitudeRad) *
+      Math.cos(centerLatitudeRad) *
+      Math.cos(toRadians(longitude - centerLongitude));
+  return cosAngle >= 0;
+}
+
+function toRadians(degrees: number): number {
+  return (degrees * Math.PI) / 180;
 }
 
 function normalizeLongitude(longitude: number, referenceLongitude: number): number {

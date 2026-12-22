@@ -54,7 +54,7 @@ describe('AnimalSelectorComponent', () => {
   });
 
   it('provides a filter that emits visibility changes for each animal', () => {
-    fixture.componentRef.setInput('allAnimals', animals);
+    fixture.componentRef.setInput('modeAnimals', animals);
     fixture.detectChanges();
 
     let change: AnimalVisibilityChange | undefined;
