@@ -7,3 +7,5 @@ dist/
 build/
 .env
 tmp_data/
+frontend/public/data/
+backend/state/slots.json

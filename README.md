@@ -88,8 +88,10 @@ uv run python scripts/edit_profiles.py
 ```
 
 Edit `backend/state/species_profiles.json` and fill in the missing fields. When a profile is
-complete, set its `needs_review` to `false` so it is no longer re-checked. The next build shows
-the new facts in the frontend.
+complete, set its `needs_review` to `false` so it is no longer re-checked. **Caution:** each daily
+run restores the profiles from the live site and overwrites this file, so a hand edit committed to
+git is lost on the next run. Until hand edits have a route to the live copy, treat the profiles on
+the site as the source of truth.
 
 ### Measured runtimes (2026-12-21)
 
@@ -106,6 +108,10 @@ Most of the time is the request interval (3 s per Movebank request, 4 s per Gemi
 
 The frontend requires Node.js 24 (the version in `.nvmrc`) and npm. Older Node
 versions fail to run the Angular CLI.
+
+The feed is not stored in git. Before starting the dev server, download the published feed into
+`frontend/public/data/` with `backend/scripts/restore_feed.py` (see
+[Building the feed](#building-the-feed)).
 
 ```bash
 nvm use
