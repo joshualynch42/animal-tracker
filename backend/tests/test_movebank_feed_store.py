@@ -66,6 +66,21 @@ def test_replace_individual_swaps_positions_and_keeps_slot_id(dirs) -> None:
     assert len(store.positions(target.slot_id)) == 1
 
 
+def test_publish_writes_state_to_the_published_copy(dirs) -> None:
+    store = open_store(dirs)
+    store.add_slot(slot(), "Stork A", [position(2), position(1)], NOW)
+
+    store.publish(NOW)
+
+    data_dir, state_dir = dirs
+    published = json.loads((data_dir / "state" / "slots.json").read_text(encoding="utf-8"))
+    assert [record["slot_id"] for record in published] == [slot_id(SPECIES, STUDY)]
+    assert (data_dir / "state" / "species_profiles.json").exists()
+    assert (state_dir / "slots.json").read_text(encoding="utf-8") == (
+        data_dir / "state" / "slots.json"
+    ).read_text(encoding="utf-8")
+
+
 def test_trim_removes_positions_older_than_sixty_days(dirs) -> None:
     store = open_store(dirs)
     target = slot()

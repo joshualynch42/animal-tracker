@@ -6,7 +6,18 @@ on:
     paths:
       - 'frontend/**'
       - '.github/workflows/deploy-pages.yml'
+  schedule:
+    - cron: '0 6 * * *'
   workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: 'First seed run: keep the checked-out feed if nothing is published yet'
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Plan the daily update and skip publishing'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -17,12 +28,77 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+env:
+  BASE_HREF: /${{ github.event.repository.name }}/
+  SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/
+
 jobs:
-  build:
+  update:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10
+
+      - name: Install backend dependencies
+        working-directory: backend
+        run: uv sync --locked
+
+      - name: Restore the published feed
+        working-directory: backend
+        env:
+          BOOTSTRAP: ${{ inputs.bootstrap }}
+        run: |
+          args=()
+          if [ "$BOOTSTRAP" = "true" ]; then args+=(--bootstrap); fi
+          uv run python scripts/restore_feed.py --site-url "$SITE_URL" "${args[@]}"
+
+      - name: Merge new fixes into the feed
+        working-directory: backend
+        env:
+          MOVEBANK_USER: ${{ secrets.MOVEBANK_USER }}
+          MOVEBANK_PWD: ${{ secrets.MOVEBANK_PWD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          uv run python scripts/update_feed.py "${args[@]}"
+
+      - name: Upload the feed for the build
+        if: ${{ !inputs.dry_run }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: feed-data
+          path: frontend/public/data
+          retention-days: 1
+
+  build:
+    needs: update
+    if: ${{ !failure() && !cancelled() && !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up uv
+        if: needs.update.result == 'skipped'
+        uses: astral-sh/setup-uv@v10
+
+      - name: Restore the published feed
+        if: needs.update.result == 'skipped'
+        working-directory: backend
+        run: uv run --locked python scripts/restore_feed.py --site-url "$SITE_URL"
+
+      - name: Use the feed from the daily update
+        if: needs.update.result == 'success'
+        uses: actions/download-artifact@v8
+        with:
+          name: feed-data
+          path: frontend/public/data
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
@@ -37,8 +113,6 @@ jobs:
 
       - name: Lint, test and build
         working-directory: frontend
-        env:
-          BASE_HREF: /${{ github.event.repository.name }}/
         run: |
           npm run lint
           npm test

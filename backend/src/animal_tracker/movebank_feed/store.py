@@ -30,6 +30,7 @@ SLOTS_FILE = "slots.json"
 PROFILES_FILE = "species_profiles.json"
 POSITIONS_DIR = "positions"
 IMAGES_DIR = "images"
+PUBLISHED_STATE_DIR = "state"
 SOURCE = "movebank"
 
 ModelT = TypeVar("ModelT", bound=BaseModel)
@@ -241,14 +242,7 @@ class FeedStore:
         self.trim(now)
         for slot_id in self.slot_ids():
             write_positions_atomic(self._position_path(slot_id), self.positions(slot_id))
-        write_json_atomic(
-            self._state_dir / SLOTS_FILE,
-            [self._slots[slot_id].model_dump(mode="json") for slot_id in self.slot_ids()],
-        )
-        write_json_atomic(
-            self._state_dir / PROFILES_FILE,
-            {slug: profile.model_dump(mode="json") for slug, profile in self._profiles.items()},
-        )
+        self._write_state()
         animals = self.build_animals(now)
         write_json_atomic(
             self._data_dir / ANIMALS_FILE,
@@ -284,10 +278,15 @@ class FeedStore:
                 profiles_changed = True
         self._orphaned_species.clear()
         if profiles_changed:
-            write_json_atomic(
-                self._state_dir / PROFILES_FILE,
-                {slug: p.model_dump(mode="json") for slug, p in self._profiles.items()},
-            )
+            self._write_state()
+
+    def _write_state(self) -> None:
+        """Write slots and profiles to the working state dir and the published copy under data/."""
+        slots = [self._slots[slot_id].model_dump(mode="json") for slot_id in self.slot_ids()]
+        profiles = {slug: p.model_dump(mode="json") for slug, p in self._profiles.items()}
+        for directory in (self._state_dir, self._data_dir / PUBLISHED_STATE_DIR):
+            write_json_atomic(directory / SLOTS_FILE, slots)
+            write_json_atomic(directory / PROFILES_FILE, profiles)
 
     def _position_path(self, slot_id: str) -> Path:
         return self._data_dir / POSITIONS_DIR / f"{slot_id}.json"

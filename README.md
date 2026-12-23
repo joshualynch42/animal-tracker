@@ -31,6 +31,7 @@ cd backend
 uv run python scripts/bootstrap_feed.py --dry-run   # collect and summarise only
 uv run python scripts/bootstrap_feed.py             # build the feed from scratch
 uv run python scripts/bootstrap_feed.py --resume    # rebuild from the tmp_data/ cache
+uv run python scripts/restore_feed.py --site-url https://<owner>.github.io/<repo>/data/   # download the published feed first
 uv run python scripts/update_feed.py --dry-run      # plan a daily update
 uv run python scripts/update_feed.py                # merge new fixes into the feed
 ```
@@ -39,11 +40,12 @@ Both scripts accept `--now <ISO-8601 UTC timestamp>` for deterministic runs. Run
 bootstrap once on a clean clone. It takes the two most recently updated accessible studies
 (`--max-studies` changes the count, `--study-id` picks specific studies) and is safe to re-run.
 
-Run the daily update once a day, for example from cron, until the scheduled workflow exists.
-It finds studies whose latest deployed location is in the last 26 hours, downloads only the
-fixes it needs, and writes the feed. A study that fails keeps its previous data and the run
-continues. The script exits non-zero only when every study fails, and then nothing is
-published.
+The daily update runs from GitHub Actions at 06:00 UTC (see [Deployment](#deployment)). To run it
+locally, first download the published feed and state with `restore_feed.py`, which refuses to
+continue if any file is missing. The update finds studies whose latest deployed location is in the
+last 26 hours, downloads only the fixes it needs, and writes the feed. A study that fails keeps its
+previous data and the run continues. The script exits non-zero only when every study fails, and then
+nothing is published.
 
 ## Data layout and model
 
@@ -53,6 +55,8 @@ published.
 - `frontend/public/data/images/<species-slug>.jpg` holds the lead image for a species.
   Only CC0, CC BY, CC BY-SA and public-domain images are used, resized to 800 px or less.
 - `backend/state/slots.json` records each slot's study, individual, last fix and last check.
+  Each run publishes `slots.json` and `species_profiles.json` under `frontend/public/data/state/`,
+  and the next run restores both from the live site.
 - `backend/state/species_profiles.json` holds the species display name, diet, native range,
   fun fact, image credit and `needs_review` flag.
 - `tmp_data/` is a gitignored cache of downloaded studies for the bootstrap.
@@ -127,20 +131,31 @@ separate copy to keep in sync.
 
 ## Deployment
 
-The frontend deploys to GitHub Pages from `.github/workflows/deploy-pages.yml`, at
+The site deploys to GitHub Pages from `.github/workflows/deploy-pages.yml`, at
 `https://<owner>.github.io/<repo-name>/`.
 
 - **Pages source:** in *Settings > Pages > Build and deployment*, set Source to **GitHub Actions**
   before the first run. Pages on a private repository requires a paid GitHub plan.
-- **Triggers:** pushes to `main` that change `frontend/**` or the workflow file, and manual runs
-  from *Actions > Deploy frontend to GitHub Pages > Run workflow*.
-- **Build:** the build job runs `npm ci`, `npm run lint`, `npm test` and
-  `npm run build -- --base-href "/<repo-name>/"`. The base href comes from the repository name,
-  so renaming the repository changes the site path.
-- **Data:** the feed is deployed from git. `frontend/public/data/` is committed and copied into the
-  build, so a data change reaches the site only after it is committed to `main`.
-- **Secrets:** the deploy needs none; it uses the built-in `GITHUB_TOKEN`. Secrets for the daily
-  data update will be listed here when that workflow is added.
+- **Triggers:**
+  - pushes to `main` that change `frontend/**` or the workflow file redeploy the site from the
+    published feed;
+  - a daily run at 06:00 UTC merges new fixes, then deploys;
+  - manual runs from *Actions > Deploy frontend to GitHub Pages > Run workflow*. Set `bootstrap` for
+    the first seed run, when nothing is published yet. Set `dry_run` to plan an update without
+    publishing.
+- **Daily update:** the `update` job restores the published feed and state from the live site,
+  merges new fixes, and uploads the result as a one-day artifact. The `build` job builds from that
+  artifact. If every study fails, the update job fails, nothing is built, and the site keeps the
+  previous data.
+- **Push deploys:** they restore the published feed from the live site before building. If the
+  restore fails, the deploy stops rather than publishing without data.
+- **Build:** the build job runs `npm run lint`, `npm test`, and
+  `npm run build -- --base-href "/<repo-name>/"`. The base href comes from the repository name, so
+  renaming the repository changes the site path.
+- **Data:** the feed and its state are published to Pages, so the daily run makes no commits to
+  `main`.
+- **Secrets:** the daily update needs `MOVEBANK_USER` and `MOVEBANK_PWD`. `GEMINI_API_KEY` is
+  optional (see [Movebank credentials](#movebank-credentials)).
 
 ## Frontend data and refresh state
 
