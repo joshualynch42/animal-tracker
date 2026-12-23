@@ -76,7 +76,9 @@ species' Wikipedia summary. A fact is kept only if the model quotes a sentence t
 verbatim in the summary (recorded in `fact_sources`). If the summary doesn't cover it, the model
 may answer from its own knowledge when it's at least 90% confident (recorded as "model judgement"
 with the confidence). Only empty fields are filled, so hand-entered values are never overwritten.
-Flagged profiles are re-checked at most once every 7 days. Add your key as `GEMINI_API_KEY=...` to
+Flagged profiles are re-checked at most once every 7 days, and profiles with no lead image are retried
+daily. A profile with no image is flagged for review, and failed lookups are logged as warnings. Add
+your key as `GEMINI_API_KEY=...` to
 `backend/.env` (gitignored). Without it, those fields stay empty.
 
 ### Adding facts by hand

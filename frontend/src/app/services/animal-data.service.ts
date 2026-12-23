@@ -22,7 +22,6 @@ export class AnimalDataService {
     validator: (value: unknown) => value is T,
   ): Observable<DataResult<T>> {
     const url = new URL(resolveDataPath(relativePath), document.baseURI);
-    url.searchParams.set('_', String(Date.now()));
     const headers = new HttpHeaders({
       'Cache-Control': 'no-cache',
       'Pragma': 'no-cache',

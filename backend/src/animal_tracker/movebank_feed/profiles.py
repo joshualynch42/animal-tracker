@@ -6,6 +6,7 @@ flagged with `needs_review`, so no text is ever invented.
 
 import html
 import io
+import logging
 import re
 import time
 from collections import Counter
@@ -21,6 +22,7 @@ from animal_tracker.movebank_feed.config import (
     FACT_RETRY_DAYS,
     IMAGE_JPEG_QUALITY,
     IMAGE_MAX_PX,
+    IMAGE_RETRY_DAYS,
     PROFILE_REQUEST_INTERVAL_SECONDS,
     PROFILE_REQUEST_TIMEOUT_SECONDS,
     USER_AGENT,
@@ -29,6 +31,8 @@ from animal_tracker.movebank_feed.config import (
 from animal_tracker.movebank_feed.facts import FACT_FIELDS, FactExtractor
 from animal_tracker.movebank_feed.selection import species_slug
 from animal_tracker.movebank_feed.store import IMAGES_DIR, FeedStore, SpeciesProfile
+
+logger = logging.getLogger(__name__)
 
 GBIF_MATCH_URL = "https://api.gbif.org/v1/species/match"
 GBIF_VERNACULAR_URL = "https://api.gbif.org/v1/species/{usage_key}/vernacularNames"
@@ -77,9 +81,13 @@ class ProfileSource:
         self.request_count += 1
         try:
             response = self._http.get(url, params=params)
-        except httpx.HTTPError:
+        except httpx.HTTPError as exc:
+            logger.warning("profile request failed for %s: %s", url, exc)
             return None
-        return response if response.is_success else None
+        if not response.is_success:
+            logger.warning("profile request for %s returned HTTP %s", url, response.status_code)
+            return None
+        return response
 
 
 def build_profile(
@@ -147,7 +155,7 @@ def fill_missing_facts(
             setattr(updated, field, text)
             updated.fact_sources[field] = origin
     updated.facts_checked_at = now
-    updated.needs_review = any(
+    updated.needs_review = updated.image_url is None or any(
         getattr(updated, field) is None for field in ("display_name", *FACT_FIELDS)
     )
     return updated
@@ -184,9 +192,11 @@ def _incomplete(profile: SpeciesProfile) -> bool:
 
 
 def _due_for_recheck(profile: SpeciesProfile, now: datetime) -> bool:
+    """A missing image is retried daily; other gaps wait FACT_RETRY_DAYS between checks."""
     if profile.facts_checked_at is None:
         return True
-    return now - profile.facts_checked_at >= timedelta(days=FACT_RETRY_DAYS)
+    interval = timedelta(days=IMAGE_RETRY_DAYS if profile.image_url is None else FACT_RETRY_DAYS)
+    return now - profile.facts_checked_at >= interval
 
 
 def _wikipedia_title(slug: str, default: str) -> str:
@@ -241,6 +251,7 @@ def _lead_image(
 ) -> tuple[str | None, str | None]:
     original = ((summary or {}).get("originalimage") or {}).get("source")
     if not original:
+        logger.warning("no Wikipedia lead image for %s", slug)
         return None, None
     filename = _original_filename(original)
     info = source.get_json(
@@ -256,13 +267,16 @@ def _lead_image(
     )
     imageinfo = _first_imageinfo(info)
     if imageinfo is None or "thumburl" not in imageinfo:
+        logger.warning("no Commons image info for %s (%s)", slug, filename)
         return None, None
     data = source.get_bytes(imageinfo["thumburl"])
     if data is None:
+        logger.warning("could not download the lead image for %s", slug)
         return None, None
     try:
         save_resized_jpeg(data, images_dir / f"{slug}.jpg")
     except OSError:
+        logger.warning("could not save the lead image for %s", slug)
         return None, None
 
     extmetadata = imageinfo.get("extmetadata") or {}

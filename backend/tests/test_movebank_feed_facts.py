@@ -145,7 +145,8 @@ def test_profile_prefers_wikidata_diet_and_records_quotes_for_llm_facts(tmp_path
     assert profile.fun_fact == "Lives long."
     assert profile.fact_sources["diet"] == "wikidata"
     assert profile.fact_sources["native_range"].startswith("It is native to Europe")
-    assert profile.needs_review is False
+    assert profile.image_url is None
+    assert profile.needs_review is True
 
 
 def test_refill_fills_only_empty_fields_and_rechecks_on_the_retry_interval(tmp_path: Path) -> None:

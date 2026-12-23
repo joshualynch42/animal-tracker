@@ -40,6 +40,7 @@ GEMINI_REQUEST_TIMEOUT_SECONDS = 60
 MIN_QUOTE_CHARS = 20
 LLM_MIN_CONFIDENCE = 0.9
 FACT_RETRY_DAYS = 7
+IMAGE_RETRY_DAYS = 1
 
 # Wikipedia article titles for species whose name is a genus or otherwise ambiguous, by slug.
 WIKIPEDIA_TITLE_OVERRIDES = {"anser": "Bean goose"}

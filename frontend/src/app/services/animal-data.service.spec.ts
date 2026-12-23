@@ -83,7 +83,7 @@ describe('AnimalDataService', () => {
     }
   });
 
-  it('resolves data URLs against the document base and adds a cache-busting parameter', () => {
+  it('resolves data URLs against the document base with a stable URL for the offline cache', () => {
     const base = document.createElement('base');
     base.href = '/animal-tracker/';
     document.head.append(base);
@@ -95,7 +95,7 @@ describe('AnimalDataService', () => {
 
       const url = new URL(request.request.url);
       expect(url.pathname).toBe('/animal-tracker/data/animals.json');
-      expect(url.searchParams.has('_')).toBe(true);
+      expect(url.search).toBe('');
       request.flush([]);
     } finally {
       base.remove();

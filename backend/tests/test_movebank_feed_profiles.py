@@ -1,16 +1,18 @@
 import io
 import json
+import logging
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import httpx
+import pytest
 from PIL import Image
 
 from animal_tracker.models.tracking import Animal, Position
-from animal_tracker.movebank_feed.config import FACT_RETRY_DAYS
+from animal_tracker.movebank_feed.config import IMAGE_RETRY_DAYS
 from animal_tracker.movebank_feed.profiles import ProfileSource, build_profile, ensure_profiles
 from animal_tracker.movebank_feed.selection import Candidate, Slot, slot_id
-from animal_tracker.movebank_feed.store import FeedStore
+from animal_tracker.movebank_feed.store import FeedStore, SpeciesProfile
 
 NOW = datetime(2026, 12, 21, 12, 0, tzinfo=timezone.utc)
 SPECIES = "Ciconia ciconia"
@@ -188,16 +190,44 @@ def test_profiles_are_built_only_for_species_without_one(tmp_path: Path) -> None
     assert store.has_profile(SPECIES)
 
 
-def test_missing_image_is_retried_once_the_recheck_interval_has_passed(tmp_path: Path) -> None:
+def test_missing_image_is_retried_after_one_day(tmp_path: Path) -> None:
     store = make_store(tmp_path / "data", tmp_path / "state")
 
     assert ensure_profiles(store, fake_web({"commons": None}), now=NOW) == [SLUG]
     assert store.get_profile(SPECIES).image_url is None
 
-    assert ensure_profiles(store, fake_web(), now=NOW + timedelta(days=1)) == []
-    later = NOW + timedelta(days=FACT_RETRY_DAYS)
-    assert ensure_profiles(store, fake_web(), now=later) == [SLUG]
+    assert ensure_profiles(store, fake_web(), now=NOW + timedelta(hours=12)) == []
+    next_day = NOW + timedelta(days=IMAGE_RETRY_DAYS)
+    assert ensure_profiles(store, fake_web(), now=next_day) == [SLUG]
     assert store.get_profile(SPECIES).image_url == f"images/{SLUG}.jpg"
+
+
+def test_missing_image_flags_profile_for_review(tmp_path: Path) -> None:
+    store = make_store(tmp_path / "data", tmp_path / "state")
+    store.set_profile(
+        SPECIES,
+        SpeciesProfile(
+            display_name="White stork",
+            diet="Frogs",
+            native_range="Europe",
+            fun_fact="Migrates south in winter",
+            needs_review=False,
+        ),
+    )
+
+    assert ensure_profiles(store, fake_web({"commons": None}), now=NOW) == [SLUG]
+
+    profile = store.get_profile(SPECIES)
+    assert profile.image_url is None
+    assert profile.needs_review is True
+
+
+def test_failed_profile_lookup_is_logged(tmp_path: Path, caplog: pytest.LogCaptureFixture) -> None:
+    with caplog.at_level(logging.WARNING):
+        build_profile(SPECIES, fake_web({"commons": None}), tmp_path / "images")
+
+    assert f"no Commons image info for {SLUG}" in caplog.text
+    assert "returned HTTP 404" in caplog.text
 
 
 def test_animal_renders_with_only_name_and_species(tmp_path: Path) -> None:
