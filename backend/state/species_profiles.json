@@ -321,5 +321,16 @@
     "fact_sources": {},
     "facts_checked_at": "2026-12-22T00:00:35.214574Z",
     "needs_review": true
+  },
+  "gyps-fulvus": {
+    "display_name": "Griffon Vulture",
+    "diet": null,
+    "native_range": null,
+    "fun_fact": null,
+    "image_url": null,
+    "image_credit": null,
+    "fact_sources": {},
+    "facts_checked_at": "2026-12-23T00:25:55.164958Z",
+    "needs_review": true
   }
 }

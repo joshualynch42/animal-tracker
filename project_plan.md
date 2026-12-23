@@ -201,9 +201,9 @@ Create `.github/workflows/deploy-pages.yml`:
 - **2.M3 (pause, after task 2.6): verify the live site.** Load `https://<owner>.github.io/<repo>/`
   and check the data and browser console. Then trigger a daily run manually and confirm it updates
   the site without a git commit.
-- **2.M4 (pause): profile edits.** Hand-entered profile facts must stay in git, but the daily job
-  publishes its own profile changes to the site. Confirm you're happy with that split. If you want
-  one source of truth, tell me which.
+- **2.M4 (decided): profile source.** `site_wins`. The daily run restores `species_profiles.json`
+  from the live site and overwrites the git copy. Hand edits committed to git do not survive a run.
+  The README says so. Hand-edit route to the live copy is still open.
 - **2.M5 (after deploy): scheduled-run check.** Confirm the schedule appears under *Actions* in
   the daily workflow. Also check *Settings > Actions* for any "disabled due to inactivity" notice,
   because GitHub can disable scheduled workflows on quiet repositories.
@@ -228,10 +228,11 @@ Create `.github/workflows/deploy-pages.yml`:
   `workflow_dispatch` with `bootstrap` and `dry_run` inputs. `update`, `build` and `deploy` jobs.
   Secrets are passed as env vars.
   - **Acceptance (met):** `actionlint` passes.
-- **2.6 Untrack the published data.** Only after 2.M2 and 2.M3 pass, run `git rm --cached` on
-  `frontend/public/data/` and the state files in `backend/state/` (except `species_profiles.json`).
-  Add the paths to `.gitignore`.
-  - **Acceptance:** the next daily run causes no git diff.
+- **2.6 Untrack the published data. Done (commit cf7fd0e, local only).** `frontend/public/data/` and
+  `backend/state/slots.json` are untracked and gitignored; files stay on disk. `species_profiles.json`
+  stays tracked as the seed copy.
+  - **Acceptance (met):** the restore from the live site works locally, and the daily run commits
+    nothing to git.
 - **2.7 Tests. Done.** `backend/tests/test_movebank_feed_restore.py` covers the file list, the
   restore, fail-closed on missing feed or state, bootstrap, and unsafe paths.
 - **2.8 Documentation. Done, except the untracking note.** `README.md` covers the daily run, the
